@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { isPlausibleToday } from "@/lib/dates";
-import { FREE_DAYS, PLAN_DAYS } from "@/lib/limits";
+import { PLAN_DAYS } from "@/lib/limits";
 import { requireUser } from "@/lib/supabase/server";
 
 export async function markPosted(songId: string, day: number, localDate: string) {
@@ -16,7 +16,7 @@ export async function markPosted(songId: string, day: number, localDate: string)
     supabase.from("completions").select("day, completed_on").eq("song_id", songId),
   ]);
 
-  if (day > FREE_DAYS && !profile?.is_pro) return { error: "Unlock the full plan to keep going." };
+  if (!profile?.is_pro) return { error: "Start your plan on My songs to keep going." };
 
   const doneDays = new Set(done?.map((c) => c.day));
   let next = 1;

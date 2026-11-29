@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
-import { FREE_SONGS, FREE_TRIAL_SPOTS, PRICE_LABEL } from "@/lib/limits";
+import { StartPlan } from "@/components/StartPlan";
 import { requireUser } from "@/lib/supabase/server";
+import { hasArtistCode, trialDays } from "@/lib/trial";
 import { SongForm } from "./SongForm";
 
 // Writing a 30-day plan takes about a minute.
@@ -10,27 +11,15 @@ export default async function NewSongPage() {
   const { supabase, user } = await requireUser();
   if (!user) redirect("/login");
 
-  const [{ data: profile }, { count }] = await Promise.all([
-    supabase.from("profiles").select("is_pro, trial_eligible").eq("id", user.id).single(),
-    supabase.from("songs").select("id", { count: "exact", head: true }),
+  const [{ data: profile }, artist] = await Promise.all([
+    supabase.from("profiles").select("is_pro, stripe_customer_id").eq("id", user.id).single(),
+    hasArtistCode(),
   ]);
 
-  const isPro = profile?.is_pro ?? false;
-  const freeWeek = profile?.trial_eligible ?? false;
-
-  if (!isPro && (!freeWeek || (count ?? 0) >= FREE_SONGS)) {
+  if (!profile?.is_pro) {
     return (
       <div className="card mx-auto mt-10 max-w-lg space-y-4 border-gold">
-        <h1 className="text-2xl font-bold">Unlock the full plan to add this song</h1>
-        <p className="text-muted">
-          {freeWeek
-            ? `Your free week covers ${FREE_SONGS} song.`
-            : `The ${FREE_TRIAL_SPOTS} free spots are taken.`}{" "}
-          The full plan is {PRICE_LABEL}: unlimited songs, all 30 days, cancel anytime.
-        </p>
-        <form action="/api/stripe/checkout" method="post">
-          <button className="btn">Unlock the full plan</button>
-        </form>
+        <StartPlan days={trialDays(artist, profile?.stripe_customer_id)} />
       </div>
     );
   }

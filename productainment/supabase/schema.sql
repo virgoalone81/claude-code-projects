@@ -38,11 +38,12 @@ create table if not exists public.completions (
 create index if not exists songs_user_id_idx on public.songs (user_id);
 create index if not exists completions_user_id_completed_on_idx on public.completions (user_id, completed_on);
 
--- How many free-week spots there are. Keep it the same as FREE_TRIAL_SPOTS in src/lib/limits.ts.
+-- The old no-card free week for the first 10 sign-ups is retired. Everyone now gets a
+-- 7-day Stripe trial (see src/lib/limits.ts), so no new account gets trial_eligible.
 create or replace function public.trial_spots_total() returns int
-language sql immutable as $$ select 10 $$;
+language sql immutable as $$ select 0 $$;
 
--- Every new login gets a profile row. The first 10 get the free week.
+-- Every new login gets a profile row.
 create or replace function public.handle_new_user() returns trigger
 language plpgsql security definer set search_path = '' as $$
 begin

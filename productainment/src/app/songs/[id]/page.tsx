@@ -1,6 +1,5 @@
 import { notFound, redirect } from "next/navigation";
 import { Streak } from "@/components/Streak";
-import { FREE_DAYS } from "@/lib/limits";
 import type { PlanDay } from "@/lib/plan";
 import { requireUser } from "@/lib/supabase/server";
 import { TodayCard } from "./TodayCard";
@@ -12,19 +11,18 @@ export default async function SongPage({ params }: PageProps<"/songs/[id]">) {
 
   const [{ data: song }, { data: profile }, { data: allCompletions }] = await Promise.all([
     supabase.from("songs").select("id, title, genre, release_date, plan").eq("id", id).maybeSingle(),
-    supabase.from("profiles").select("is_pro, trial_eligible").eq("id", user.id).single(),
+    supabase.from("profiles").select("is_pro").eq("id", user.id).single(),
     supabase.from("completions").select("song_id, day, completed_on"),
   ]);
   if (!song) notFound();
 
   const isPro = profile?.is_pro ?? false;
-  // Only the first 10 sign-ups get the free week. Everyone else needs the full plan.
-  const freeDays = profile?.trial_eligible ? FREE_DAYS : 0;
   const plan = song.plan as PlanDay[];
   const completions = (allCompletions ?? []).filter((c) => c.song_id === song.id);
   const doneDays = new Set(completions.map((c) => c.day));
   const task = plan.find((d) => !doneDays.has(d.day)) ?? null;
-  const locked = !!task && task.day > freeDays && !isPro;
+  // The plan opens once the artist starts the full plan (their free trial counts).
+  const locked = !!task && !isPro;
 
   return (
     <div className="space-y-8 pt-6">
@@ -41,7 +39,6 @@ export default async function SongPage({ params }: PageProps<"/songs/[id]">) {
         songId={song.id}
         task={locked ? { ...task!, hook: "", film: "", caption: "", confidence: "" } : task}
         locked={locked}
-        hadFreeWeek={freeDays > 0}
         completions={completions}
       />
 
@@ -50,7 +47,7 @@ export default async function SongPage({ params }: PageProps<"/songs/[id]">) {
         <ol className="grid gap-2">
           {plan.map((d) => {
             const done = doneDays.has(d.day);
-            const hidden = d.day > freeDays && !isPro;
+            const hidden = !isPro;
             return (
               <li
                 key={d.day}
@@ -60,7 +57,7 @@ export default async function SongPage({ params }: PageProps<"/songs/[id]">) {
               >
                 <span className="w-14 shrink-0 text-muted tabular-nums">Day {d.day}</span>
                 <span className={`flex-1 ${done ? "text-muted line-through" : ""}`}>
-                  {hidden ? "Unlock the full plan to see this day" : d.title}
+                  {hidden ? "Start your plan to see this day" : d.title}
                 </span>
                 {done && <span className="text-gold">Posted</span>}
               </li>

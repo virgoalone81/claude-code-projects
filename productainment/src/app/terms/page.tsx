@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage } from "@/components/LegalPage";
 import { CONTACT_EMAIL } from "@/lib/env";
-import { FREE_DAYS, FREE_TRIAL_SPOTS, PLAN_DAYS, PRICE_LABEL } from "@/lib/limits";
+import { PLAN_DAYS, PRICE_LABEL, TRIAL_DAYS } from "@/lib/limits";
 
 export const metadata: Metadata = { title: "Terms of Service | Productainment" };
 
@@ -27,11 +27,13 @@ export default function TermsPage() {
         read before you post. You mark each day when you post, and the app tracks your streak.
       </p>
 
-      <h2>The free week</h2>
+      <h2>The free trial</h2>
       <p>
-        The first {FREE_TRIAL_SPOTS} people who create an account get their first {FREE_DAYS} days free for one
-        song. No card is needed for the free week. Once those {FREE_TRIAL_SPOTS} spots are taken, new accounts start
-        on the full plan.
+        Every new account can try the full plan free for {TRIAL_DAYS} days. Clients in Terrance Wilburn&apos;s
+        30-Day Artist program get 3 months free with the code they&apos;re given. To start a trial, you add a card
+        through Stripe. If you cancel before the trial ends, you aren&apos;t charged. If you don&apos;t cancel, your
+        card is charged {PRICE_LABEL} when the trial ends and every month after that until you cancel. One free
+        trial per account.
       </p>
 
       <h2>The full plan and billing</h2>

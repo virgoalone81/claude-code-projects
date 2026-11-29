@@ -2,8 +2,9 @@
 
 One song in. A 30-day TikTok and YouTube Shorts plan out. One task a day, a confidence note before each post, and a streak counter.
 
-- **Free week (first 10 sign-ups only):** 1 song, days 1 to 7, no card. The landing page shows how many of the 10 spots are left.
-- **Full plan, $12/month:** unlimited songs, all 30 days. Everyone after the first 10 starts here.
+- **Full plan, $12/month:** unlimited songs, all 30 days.
+- **7-day free trial for everyone:** they add a card at Stripe Checkout, get the full plan for 7 days, and pay $12/month after that unless they cancel. One trial per account.
+- **3 months free for 30-Day Artist clients:** they open `/artist?code=<ARTIST_TRIAL_CODE>` once, then sign up. Their checkout gets a 90-day trial.
 
 ## Launch checklist
 
@@ -22,11 +23,12 @@ One song in. A 30-day TikTok and YouTube Shorts plan out. One task a day, a conf
 2. Check the price is **$12.00 a month, recurring**. Copy its **Price ID** (`price_...`) into Vercel as `STRIPE_PRICE_ID`.
 3. Open **Settings > Billing > Customer portal** and turn on cancellations, so people can cancel on their own.
 4. Copy your secret key from **Developers > API keys** into Vercel as `STRIPE_SECRET_KEY`. Start in test mode.
+5. Nothing to set for the trial in Stripe. The app asks Stripe for 7 days (or 90 with the artist code) at checkout.
 
 ### 4. Vercel (hosting). Your account already exists.
 1. Move to the **Pro** plan. Vercel's free Hobby plan does not allow apps that take payments.
 2. **Add New > Project**, import `virgoalone81/claude-code-projects`, set **Root Directory** to `productainment`.
-3. Add every variable from `.env.example` under **Settings > Environment Variables**, then **Deploy**.
+3. Add every variable from `.env.example` under **Settings > Environment Variables** (including `ARTIST_TRIAL_CODE`), then **Deploy**.
 4. Under **Settings > Domains**, add `app.musicbizmanifesto.com`. Vercel shows one CNAME record to add at GoDaddy.
 
 ### 5. Stripe webhook
@@ -36,10 +38,10 @@ One song in. A 30-day TikTok and YouTube Shorts plan out. One task a day, a conf
 4. Copy the signing secret (`whsec_...`) into Vercel as `STRIPE_WEBHOOK_SECRET` and redeploy.
 
 ### 6. Test, then launch
-1. Sign up with your own email, build a plan, pay with Stripe's test card `4242 4242 4242 4242`, then cancel under **Manage billing**.
-2. In Supabase **SQL Editor**, run `supabase/reset-free-spots.sql`. Your test accounts give their free spots back, so all 10 go to real artists.
+1. Sign up with your own email, click **Start my free trial**, use Stripe's test card `4242 4242 4242 4242`. Checkout should say 7 days free. Build a plan, then cancel under **Manage billing**.
+2. Open `/artist?code=<your ARTIST_TRIAL_CODE>` in a private window, sign up with a second email and start the trial. Checkout should say 90 days free.
 3. Switch Stripe to live mode: live secret key, live Price ID and a live webhook secret in Vercel. Redeploy.
-4. Announce it. The first 10 artists get the free week.
+4. Announce it.
 
 ## Run it on your computer
 
@@ -57,8 +59,9 @@ Open http://localhost:3000.
 | What | File |
 | --- | --- |
 | The instructions Claude follows to write each plan | `src/lib/plan.ts` |
-| Prices, free week and the 10 free spots | `src/lib/limits.ts` (and `trial_spots_total()` in `supabase/schema.sql`) |
-| Landing page and the free-spots counter | `src/app/page.tsx` |
+| Price and trial lengths | `src/lib/limits.ts` |
+| Trial rules and the 30-Day Artist code | `src/lib/trial.ts`, `src/app/artist/route.ts` |
+| Landing page | `src/app/page.tsx` |
 | Song questions | `src/app/songs/new/SongForm.tsx` |
 | Today's task screen | `src/app/songs/[id]/TodayCard.tsx` |
 | Terms, Privacy, Refunds | `src/app/terms`, `src/app/privacy`, `src/app/refunds` |

@@ -1,8 +1,10 @@
 export const PLAN_DAYS = 30;
-export const FREE_DAYS = 7;
-export const FREE_SONGS = 1;
 export const PRICE_LABEL = "$12/month";
 
-// Only the first 10 artists who sign up get the free week.
-// To change the number, change it here AND in public.trial_spots_total() in supabase/schema.sql.
-export const FREE_TRIAL_SPOTS = 10;
+// Every new artist gets a free trial of the full plan. Stripe takes a card at the start and
+// charges $12/month when the trial ends, unless they cancel first. One trial per account.
+export const TRIAL_DAYS = 7;
+
+// Clients in the 30-Day Artist program get 3 months free. They open
+// /artist?code=<ARTIST_TRIAL_CODE> once, and their checkout gets the longer trial.
+export const ARTIST_TRIAL_DAYS = 90;
