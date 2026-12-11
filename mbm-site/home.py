@@ -111,7 +111,15 @@ def block_b():
  <p class="mb-ps mb-rv"><b>P.S.</b> The businesses that keep winning fix one limit at a time. Get the diagnostic and find yours today.</p>
 </div></section>
 {footer()}
-</div>{JS}"""
+</div>{JS}{label_js()}"""
+
+
+def label_js():
+    # The opt-in form is a shared master block, so its stored button text stays as is.
+    # This sets the words people and search engines read; the CSS swap covers the first paint.
+    return ("<script>(function(){var b=document.getElementById('%s');if(!b)return;"
+            "b.setAttribute('aria-label','%s');var d=b.querySelector('div');if(d)d.textContent='%s';})();</script>"
+            % (BUTTON_ID, BUTTON_LABEL, BUTTON_LABEL))
 
 
 if __name__ == "__main__":
