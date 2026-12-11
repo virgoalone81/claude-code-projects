@@ -608,8 +608,37 @@ def ebook_page(key):
 <div class="foot"><div class="brand">Music Biz Manifesto <i>· Terrance Wilburn</i></div>
 <p>Educational information only. No earnings or results are guaranteed. Published by VIRGO 81 LLC.</p>
 <a href="{SITE}/terms">Terms</a>·<a href="{SITE}/privacy">Privacy</a>·<a href="mailto:info@musicbizmanifesto.com">info@musicbizmanifesto.com</a></div>""",
-             "</div>", JS]
+             "</div>", exit_box(key), JS]
     return "".join(parts)
+
+
+def exit_box(key):
+    """The 'Before you go' box for e-book pages. Same job as the old exit box:
+    shows once when the mouse leaves the top of the window (desktop only)."""
+    b = BOOKS[key]
+    return f"""<style>
+#mbx2{{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:16px}}
+#mbx2.on{{display:flex}}
+#mbx2 .bg{{position:absolute;inset:0;background:rgba(5,5,5,.78)}}
+#mbx2 .card{{position:relative;width:100%;max-width:520px;animation:mbx2In .35s ease-out}}
+#mbx2 .x{{position:absolute;top:10px;right:10px;z-index:3;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font:400 24px/34px Arial,sans-serif;cursor:pointer;padding:0}}
+#mbx2 .pop{{background:#0B0B0B;padding:34px 28px;text-align:center;border:1px solid rgba(212,175,55,.4);border-radius:8px}}
+#mbx2 .pop h2{{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height:1.15;color:#F7F1E2;margin:0 0 12px}}
+#mbx2 .pop p{{color:#CFC5AB;font-size:15.5px;max-width:460px;margin:0 auto 18px;font-family:Montserrat,sans-serif}}
+@keyframes mbx2In{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}
+</style>
+<div id="mbx2" role="dialog" aria-modal="true" aria-label="Before you go"><div class="bg"></div><div class="card mbb">
+<button class="x" type="button" aria-label="Close">×</button>
+<div class="pop"><p class="kick" style="color:#D4AF37">Before you go</p><h2>{E(b['popup_h'])}</h2><p>{E(b['popup_p'])}</p>
+<a class="btn" href="{SITE}{b['guide_path']}">Send me the {E(b['guide'])}</a></div></div></div>
+<script>(function(){{var k='mbx2_{key}',box=document.getElementById('mbx2');if(!box)return;
+function seen(){{try{{return localStorage.getItem(k)==='1'}}catch(e){{return false}}}}
+function mark(){{try{{localStorage.setItem(k,'1')}}catch(e){{}}}}
+function close(){{box.classList.remove('on')}}
+box.querySelector('.x').onclick=close;box.querySelector('.bg').onclick=close;
+document.addEventListener('keydown',function(e){{if(e.key==='Escape')close()}});
+setTimeout(function(){{document.addEventListener('mouseout',function h(e){{if(e.relatedTarget||e.clientY>0||seen())return;
+mark();box.classList.add('on');document.removeEventListener('mouseout',h)}})}},2500);}})();</script>"""
 
 
 if __name__ == "__main__":
