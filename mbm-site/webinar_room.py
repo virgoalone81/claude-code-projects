@@ -37,14 +37,14 @@ CSS = """
 .mbw .r{display:inline-block;margin:6px 0 0;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#231A03;
  background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%);background-size:220% 100%;
  padding:12px 20px;border-radius:999px;animation:mbwShine 5s ease-in-out infinite}
-.mbw .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-.mbw .rv.in{opacity:1;transform:none}
+.mbw.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.mbw.js .rv.in{opacity:1;transform:none}
 @keyframes mbwShine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @media (max-width:600px){.mbw{padding:26px 18px 24px}.mbw h1{font-size:28px}.mbw li,.mbw .l{font-size:15px}.mbw .r{font-size:12px;letter-spacing:.1em}}
 @media (prefers-reduced-motion:reduce){.mbw .rv{opacity:1;transform:none;transition:none}.mbw .gi,.mbw .r{animation:none}}
 """
 
-JS = """<script>(function(){var b=document.getElementById('mbw');if(!b)return;
+JS = """<script>(function(){var b=document.getElementById('mbw');if(!b)return;b.classList.add('js');
 var h=b.querySelector('h1'),r=b.querySelector('.r');
 var live=%s,liveR=%s;
 function show(){var e=b.querySelectorAll('.rv:not(.in)');for(var i=0;i<e.length;i++)(function(x,i){setTimeout(function(){x.classList.add('in')},120*i)})(e[i],i)}
