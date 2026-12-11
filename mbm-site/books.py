@@ -530,6 +530,9 @@ def form_css(row):
 {r} label,{r} span,{r} div,{r} p{{font-family:Montserrat,Arial,sans-serif}}
 {r} button[type=submit],{r} button{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important}}
 {r} button *{{color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important}}
+{r} [id^="agreement-"]{{max-height:150px!important;overflow:auto!important;border:1px solid #E7DCC4!important;background:#fff!important;padding:12px 14px!important;border-radius:4px!important}}
+{r} [id^="agreement-"] *{{font-size:12px!important;line-height:1.5!important;color:#5C5646!important}}
+{r} [id^="orderbump-"]{{border-radius:6px!important;box-shadow:0 12px 30px rgba(60,40,10,.08)!important}}
 """
 
 
