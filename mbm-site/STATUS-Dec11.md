@@ -64,3 +64,8 @@ This follows claude/MBM-Scored-Guides-Status.md. The Starter Kit row there (5223
 - Terms and privacy patch applied and checked live. Terms still carry old course wording ("free", "independent", "MUSICOACH" footer).
 - The account email footer says "TERRANCE WILBURN - MUSICOACH | Made Special for Independent creators!" on every email. It's an account-wide setting.
 - Change Log rows 496 to 498.
+
+## Update Dec 11, 3:00 PM ET
+- Email footer (musicbizmanifesto.com sender) first line is now "Terrance Wilburn | Music Biz Manifesto". The virgo81.com footer is a separate setting and stays blank. Change Log row 499.
+- Kit emails 2 to 10 rewritten for winners from mbm-site/emails/kit_emails.py (commit 034b3fe). Saved through the step editor, each checked: body, subject and preview exactly as written, active, timing unchanged. All 11 links open. Change Log row 500.
+- Next: thank-you page /ty rebuild on brand (still the old navy design); terms language pass (old course wording, "MUSICOACH" footer line); the 14 guide opt-in pages.
