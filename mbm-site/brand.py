@@ -179,9 +179,11 @@ CSS = r"""
 """
 
 
-def form_css(form_id, button_id):
+def form_css(form_id, button_id, label=None):
     """Restyle a native systeme opt-in form from the page's own CSS (the form entity itself stays untouched)."""
     f, b = "#" + form_id, "#" + button_id
+    # Label swap goes last and one level more specific, so it wins over the button text rule below.
+    swap = (f"{f} {b} div{{font-size:0!important;letter-spacing:0!important}}{f} {b} div:after{{content:\"{label}\";font-size:14px!important;letter-spacing:.16em!important}}\n" if label else "")
     return f"""
 {f}{{box-sizing:border-box!important;max-width:560px;width:calc(100% - 40px);margin:0 auto!important;background:linear-gradient(180deg,#141418,#0E0E12)!important;border:1px solid rgba(212,175,55,.42)!important;border-radius:6px!important;padding:30px!important;box-shadow:0 30px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.04)}}
 {f} input{{box-sizing:border-box!important;width:100%!important;background:#08080A!important;color:#F3EEE4!important;border:1px solid rgba(243,238,228,.16)!important;border-radius:3px!important;font-family:Inter,sans-serif!important;font-size:16px!important;padding:17px 18px!important;transition:border-color .3s,box-shadow .3s}}
@@ -191,10 +193,10 @@ def form_css(form_id, button_id):
 {b} div,{b}{{font-family:Montserrat,sans-serif!important;font-weight:800!important;font-size:14px!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:#0B0B0B!important}}
 {b}:hover{{transform:translateY(-2px);box-shadow:0 18px 44px rgba(212,175,55,.34)}}
 @media (max-width:520px){{{f}{{padding:20px!important;width:calc(100% - 32px)}}}}
-"""
+""" + swap
 
 
-def seal(uid, ring_text="MUSIC BIZ MANIFESTO • OWN WHAT YOU MAKE • GET PAID FOR IT • ", size=470, spin=True, mono_size=86):
+def seal(uid, ring_text="MUSIC BIZ MANIFESTO • GROWTH ADVISORY • OWN WHAT YOU MAKE • ", size=470, spin=True, mono_size=86):
     """MBM seal: a gold ring with circular text around the MBM monogram (original mark, not the VIRGO 81 seal)."""
     g = f"mbg{uid}"
     spin_cls = ' class="mb-spin"' if spin else ""
