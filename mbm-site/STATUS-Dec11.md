@@ -54,3 +54,13 @@ This follows claude/MBM-Scored-Guides-Status.md. The Starter Kit row there (5223
 3. Swap the PDF link and rename "Starter Kit" in email 6130416 (and the other kit emails in campaign 1205039) and page 45236595; then delete old kit file 52239585.
 4. Apply the terms (45067325) and privacy (45067351) patch.
 5. Check live at phone and desktop size and log each change in the Change Log.
+
+## Update Dec 11, 2:30 PM ET: all live
+- Done through your own Chrome (already signed in to systeme), no sign-in card needed.
+- Home page 45214402 live (commit 88d490b). Opt-in button reads "Send me the Growth Diagnostic". Page schema now describes the advisory firm; the old free-course item is gone. Lesson: a script that changed the button before the page's own code finished drawing broke the reveal animations (sections stayed blank). Fixed: the button words now change only 3 seconds after full load, and the reveal code watches redrawn blocks. Checked live: all 32 sections show, no page errors.
+- Growth Diagnostic PDF 52252718 and cover 52252717 uploaded. Old kit file 52239585 deleted.
+- Thank-you page /ty (45236595) renamed and re-linked; "free", "independent artists", "Subscribe" and "Musicoach" removed. Still the old navy design: rebuild on brand is next.
+- Kit campaign 1205039: email 1 rewritten for the Diagnostic; emails 2 to 10 renamed. Emails 2 to 10 are still written for artists starting out (gear, Pringles can, "most artists I talk to"): a full winners rewrite is next.
+- Terms and privacy patch applied and checked live. Terms still carry old course wording ("free", "independent", "MUSICOACH" footer).
+- The account email footer says "TERRANCE WILBURN - MUSICOACH | Made Special for Independent creators!" on every email. It's an account-wide setting.
+- Change Log rows 496 to 498.
