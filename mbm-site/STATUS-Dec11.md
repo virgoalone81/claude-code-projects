@@ -33,3 +33,24 @@ This follows claude/MBM-Scored-Guides-Status.md. The Starter Kit row there (5223
 - The 14 guide opt-in pages in the same design: /surviving, /surviving-free-guide, /six-figure, /six-figure-free-guide, /12producersecrets, /producer-secrets-free-guide, /music-marketing, /mega-manual-free-guide, /radio-ready, /radio-ready-free-guide, /high-ticket, /high-ticket-free-guide, /master-starter-kit, /release-mistakes.
 - Home page header code (schema) still says "free" and "independent".
 - 19 campaign emails still use "independent artist(s)" in general copy (course names and levels included); his rule says none anywhere.
+
+## Update Dec 11, 10:30 AM ET
+
+### MBM is now a growth advisory and strategy firm (his words, 9:55 to 10:13 AM ET)
+- "MBM • is now an Advisory and Strategy Firm (e.g., Music business Growth Advisory)". Offers: high-ticket self-paced courses, templates/SOPs, paid newsletters, group coaching. His rule: say "coaching" or "group coaching", never "workshop" or "training".
+- Home page: "We are for winners... I help winners win, not losers to learn how to win. Don't mention anything old."
+- His pick for the one action on the home page: "Get the Growth Diagnostic" (the Starter Kit, renamed for winners).
+- "That video is fine for the minicourse, not the main page": the "Made in a closet" video comes off the home page.
+- Prices: none set or suggested by me. The four formats and price ranges in his pasted doc are his to set.
+
+### Built and checked (not live yet: needs one systeme sign-in)
+- Home page rewrite, GitHub commit 0ee5231 (branch mbm-site-brand, mbm-site/out/home-a.html and home-b.html). Headline "Growth strategy for the ones already winning." One action: the Growth Diagnostic. Sections: proof strip (15 books, 6 Manifesto books, 8-figure owners coached, 2023 Full Sail valedictorian), the cost of winning, six areas, how we work (Executive Briefing, operating systems, implementation systems, group coaching), who leads the firm, the offer, P.S. No video, no "free", no "independent", no old story. Button label set from the page CSS to "Send me the Growth Diagnostic" (the form is master block 369389 and stays untouched). Checked on his Mac at phone and desktop size.
+- Growth Diagnostic PDF (10 pages) on his Mac: Code/mbm-guides/final/MBM-Music-Biz-Manifesto-Growth-Diagnostic.pdf, cover Code/mbm-guides/covers/MBM-cover-growth-diagnostic.jpg. Six areas: Reach, Marketing, Ownership, Pricing, Production, Craft. Scanned: no "free", "independent", "Starter Kit", "workshop" or "training". All 7 links answer 200.
+- Terms and privacy update for the advisory firm, B2B purchases (company card, invoice/PO with ACH, wire or company check), single-seat and Team License, paid newsletters, group coaching, "frameworks, not advice" and IP ownership by VIRGO 81 LLC: mbm-site/legal/legal_patch.json. Have a Florida attorney review it.
+
+### Waiting on the sign-in, in this order
+1. Upload the Diagnostic PDF and cover; point the home cover at it.
+2. Save home blocks A and B, remove the video block, set SEO title "Music Biz Manifesto | Music Business Growth Advisory".
+3. Swap the PDF link and rename "Starter Kit" in email 6130416 (and the other kit emails in campaign 1205039) and page 45236595; then delete old kit file 52239585.
+4. Apply the terms (45067325) and privacy (45067351) patch.
+5. Check live at phone and desktop size and log each change in the Change Log.
