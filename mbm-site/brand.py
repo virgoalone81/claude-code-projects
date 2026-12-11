@@ -122,6 +122,18 @@ CSS = r"""
 .mb-foot a:hover{color:var(--mb-gold)!important}
 .mb-video{max-width:860px;margin:0 auto}
 .mb-seal-svg{width:100%;height:auto;display:block}
+/* existing video block, restyled to the brand */
+.mbx .mb-video .mbm-vbox{margin:0 auto;padding:0;max-width:860px}
+.mbx .mb-video .mbm-vbox .eyebrow{font-family:Inter,sans-serif;font-weight:600;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mb-gold)}
+.mbx .mb-video .mbm-vbox h3{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(32px,4.4vw,52px);line-height:1.08;color:#fff;margin:10px 0 14px}
+.mbx .mb-video .mbm-vbox .mbm-vlead{color:var(--mb-mute);font-size:17px}
+.mbx .mb-video .mbm-vid{border:1px solid rgba(212,175,55,.45);border-radius:6px;background:#000;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.mbx .mb-video .mbm-vid video{background:#000}
+.mbx .mb-video .mbm-vid .mbm-vplay{background:linear-gradient(120deg,#B8912A,#D4AF37 45%,#E9CF7A);color:#0B0B0B;font-family:Montserrat,sans-serif;font-weight:800;border-radius:3px;letter-spacing:.14em}
+.mbx .mb-video .mbm-vid .mbm-vplay i{border-color:transparent transparent transparent #0B0B0B}
+.mbx .mb-video .mbm-vbox .mbm-vnote{color:var(--mb-mute)}
+.mbx .mb-video .mbm-vbox .mbm-vnote a{color:var(--mb-gold)}
+
 /* transitions */
 .mb-js .mb-rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--mb-ease),transform 1s var(--mb-ease)}
 .mb-js .mb-rv[data-d="1"]{transition-delay:.12s}.mb-js .mb-rv[data-d="2"]{transition-delay:.24s}.mb-js .mb-rv[data-d="3"]{transition-delay:.36s}.mb-js .mb-rv[data-d="4"]{transition-delay:.48s}.mb-js .mb-rv[data-d="5"]{transition-delay:.6s}
