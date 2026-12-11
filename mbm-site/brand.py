@@ -79,7 +79,7 @@ CSS = r"""
 .mb-light{background:var(--mb-paper);color:var(--mb-ink);padding:110px 0}
 .mb-light .mb-kick{color:var(--mb-gold-lo)}
 .mb-light p{color:#3a3a3a}
-.mb-callout{border-left:2px solid var(--mb-slate);background:#EEF1F4;padding:22px 26px;margin:30px 0 0;font-size:18px;color:var(--mb-ink)!important;font-weight:500}
+.mbx .mb-callout{border-left:2px solid var(--mb-slate);background:#EEF1F4;padding:22px 26px;margin:30px 0 0;font-size:18px;color:var(--mb-ink)!important;font-weight:500}
 .mb-two{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
 .mb-big{font-size:19px;line-height:1.7}
 /* cards */
@@ -113,8 +113,8 @@ CSS = r"""
 .mb-list{list-style:none;padding:0;margin:26px 0 34px}
 .mb-list li{position:relative;padding:14px 0 14px 34px;border-bottom:1px solid var(--mb-line);color:var(--mb-ivory)}
 .mb-list li:before{content:"";position:absolute;left:0;top:19px;width:16px;height:16px;border:1px solid var(--mb-gold);transform:rotate(45deg)}
-.mb-guarantee{font-size:15px;color:var(--mb-mute);border-left:2px solid var(--mb-slate);padding:6px 0 6px 18px;margin:0 0 30px}
-.mb-ps{margin-top:40px;color:var(--mb-mute);font-size:16px}
+.mbx .mb-guarantee{font-size:15px;color:var(--mb-mute);border-left:2px solid var(--mb-slate);padding:6px 0 6px 18px;margin:0 0 30px}
+.mbx .mb-ps{margin-top:40px;color:var(--mb-mute);font-size:16px}
 .mb-ps b{color:var(--mb-gold)}
 .mb-foot{border-top:1px solid var(--mb-line);padding:46px 0 60px;text-align:center;background:var(--mb-bg)}
 .mb-foot p{font-size:12px;color:rgba(243,238,228,.45);margin:14px 0 0;letter-spacing:.04em}
