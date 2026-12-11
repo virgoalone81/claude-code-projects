@@ -42,7 +42,7 @@ def block_a():
    <ul class="mb-checks mb-rv" data-d="3"><li>Marketing that moves buyers</li><li>Rights and paperwork locked down</li><li>Growth that lasts</li></ul>
   </div>
   <div class="mb-art mb-rv" data-d="2"><div class="mb-seal">{seal("h")}</div>
-   <img class="mb-cover" src="{COVERS['starter']}" alt="The Music Biz Manifesto Growth Diagnostic by Terrance Wilburn" width="640" height="829" fetchpriority="high"></div>
+   <img class="mb-cover" src="{COVERS['diagnostic']}" alt="The Music Biz Manifesto Growth Diagnostic by Terrance Wilburn" width="640" height="829" fetchpriority="high"></div>
  </div>
  <div class="mb-wrap mb-ask mb-rv" id="mbx-optin"><p class="mb-kick" style="justify-content:center"><span class="mb-rule"></span>The Growth Diagnostic{RULE_R}</p>
   <h2 class="mb-h3">Find the one limit on your growth.</h2><p>Enter your first name and email, and I'll send you the Growth Diagnostic.</p></div>

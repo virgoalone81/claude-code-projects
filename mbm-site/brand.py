@@ -6,6 +6,7 @@ import random
 CDN = "https://d1yei2z3i6k35z.cloudfront.net/8133091/"
 COVERS = {
     "starter": CDN + "6b1c03e4596983.01173182_MBM-cover-starter-kit.jpg",
+    "diagnostic": CDN + "6b1c4971d04d81.82140422_MBM-cover-growth-diagnostic.jpg",
     "ownership": CDN + "6b1c03e457a141.57654621_MBM-cover-ownership-audit.jpg",
     "studio": CDN + "6b1c03e44fc811.62251204_MBM-cover-studio-checklist.jpg",
     "producer": CDN + "6b1c03e451ca08.05980981_MBM-cover-producer-cheat-sheet.jpg",
