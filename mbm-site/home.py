@@ -116,10 +116,13 @@ def block_b():
 
 def label_js():
     # The opt-in form is a shared master block, so its stored button text stays as is.
-    # This sets the words people and search engines read; the CSS swap covers the first paint.
-    return ("<script>(function(){var b=document.getElementById('%s');if(!b)return;"
-            "b.setAttribute('aria-label','%s');var d=b.querySelector('div');if(d)d.textContent='%s';})();</script>"
-            % (BUTTON_ID, BUTTON_LABEL, BUTTON_LABEL))
+    # This sets the words people and search engines read once the page's own code has drawn the form.
+    # It changes the text node's value only (never swaps nodes), so the form's own updates keep working.
+    return ("<script>(function(){var I='%s',L='%s';function f(){var b=document.getElementById(I);if(!b)return;"
+            "b.setAttribute('aria-label',L);var d=b.querySelector('div'),t=d&&d.firstChild;"
+            "if(t&&t.nodeType===3&&t.nodeValue!==L)t.nodeValue=L;}"
+            "[0,400,1200,2500,5000].forEach(function(ms){setTimeout(f,ms)});window.addEventListener('load',f);})();</script>"
+            % (BUTTON_ID, BUTTON_LABEL))
 
 
 if __name__ == "__main__":
