@@ -221,6 +221,8 @@ if(!('IntersectionObserver' in window)){for(var i=0;i<els.length;i++)els[i].clas
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mb-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
 for(var j=0;j<els.length;j++)io.observe(els[j])}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+/* If the page's own code redraws a block, its new parts get watched too. */
+window.addEventListener('load',show);setTimeout(show,2500);setTimeout(show,6000);
 setTimeout(function(){var h=document.querySelectorAll('.mb-hero .mb-rv,.mb-hero .mb-rule');for(var k=0;k<h.length;k++)h[k].classList.add('mb-in')},1800);
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#mbx-optin"]');if(!a)return;var t=document.getElementById('mbx-optin');if(!t)return;ev.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});
 setTimeout(function(){var f=document.querySelector('form[id^="optinform"] input');if(f)f.focus({preventScroll:true})},700)});
