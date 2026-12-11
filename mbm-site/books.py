@@ -581,7 +581,7 @@ def popup(key):
 .mbb.pop{{background:var(--dark);padding:34px 28px;text-align:center;border:1px solid rgba(212,175,55,.4);border-radius:8px}}
 .mbb.pop h2{{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height:1.15;color:var(--cream);margin:0 0 12px}}
 .mbb.pop p{{color:#CFC5AB;font-size:15.5px;max-width:460px;margin:0 auto 18px}}</style>
-<div class="mbb pop"><p class="kick" style="color:#D4AF37">Before you go</p><h2>{E(b['popup_h'])}</h2><p>{E(b['popup_p'])}</p>
+<div class="mbb pop"><h2>{E(b['popup_h'])}</h2><p>{E(b['popup_p'])}</p>
 <a class="btn" href="{SITE}{b['guide_path']}">Send me the {E(b['guide'])}</a></div>"""
 
 
@@ -590,7 +590,7 @@ def ebook_page(key):
     href = SITE + b["eb_checkout"]
     line = "Digital edition · $19.99 · instant access"
     label = "Get the digital edition — $19.99"
-    paper = f'<p class="pl" style="margin-top:14px">Want paper? <a href="{SITE}{b["pb_path"]}" style="color:#D4AF37;text-decoration:underline">Get the paperback for $29.95 + $9.99 U.S. S&amp;H</a></p>'
+    paper = f'<p class="pl" style="margin-top:14px;text-transform:none;letter-spacing:.02em;font-size:15px;font-weight:500">Want paper? <a href="{SITE}{b["pb_path"]}" style="color:#D4AF37;text-decoration:underline">Get the paperback for $29.95 + $9.99 U.S. S&amp;H</a></p>'
     parts = [FONT_LINK, f"<style>{CSS}</style>", '<div class="mbb">', top_bar(b),
              hero(b, href, label, line, "Read It Tonight...",
                   f'Get <b style="color:#F7F1E2">{E(b["title"])}</b> as a digital edition and start reading in minutes.' + paper),
@@ -629,7 +629,7 @@ def exit_box(key):
 </style>
 <div id="mbx2" role="dialog" aria-modal="true" aria-label="Before you go"><div class="bg"></div><div class="card mbb">
 <button class="x" type="button" aria-label="Close">×</button>
-<div class="pop"><p class="kick" style="color:#D4AF37">Before you go</p><h2>{E(b['popup_h'])}</h2><p>{E(b['popup_p'])}</p>
+<div class="pop"><h2>{E(b['popup_h'])}</h2><p>{E(b['popup_p'])}</p>
 <a class="btn" href="{SITE}{b['guide_path']}">Send me the {E(b['guide'])}</a></div></div></div>
 <script>(function(){{var k='mbx2_{key}',box=document.getElementById('mbx2');if(!box)return;
 function seen(){{try{{return localStorage.getItem(k)==='1'}}catch(e){{return false}}}}
