@@ -1,3 +1,4 @@
 out/preview*
 out/*.png
 node_modules/
+__pycache__/
