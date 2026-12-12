@@ -87,11 +87,11 @@ def middle():
 
 def bottom():
     return f"""{FONT_LINK}<style>{CSS}{XCSS}</style><div class="mbb">
-<section class="darks"><div class="n">
+<section class="darks final"><div class="n">
 <p class="kick rv" style="color:#D4AF37">Get the Textbook Edition</p>
 <h2 class="rv">$97. One Payment. <span class="gi">The Whole System, In Order.</span></h2>
 <p class="rv">Instant download after purchase. No income or fame promise, just the whole system, in order, built around the problems these six books were written to solve.</p>
-<ul class="final" style="display:block"><li class="rv">All six Music Biz Manifesto books, complete and in order</li>
+<ul style="display:block"><li class="rv">All six Music Biz Manifesto books, complete and in order</li>
 <li class="rv">Start Here: the whole system in seven parts</li>
 <li class="rv">The 15-week course guide, three projects, a capstone and a rubric</li>
 <li class="rv">The 20-page Classroom Workbook</li>
