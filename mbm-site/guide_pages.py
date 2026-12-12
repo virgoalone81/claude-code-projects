@@ -173,7 +173,7 @@ def btn(label, small="PDF · sent to your inbox right away"):
 
 EXTRA_CSS = """
 .mbb .hero.g{padding:40px 0 26px}
-.mbb .gcov{max-width:230px;margin:26px auto 0;filter:drop-shadow(0 26px 36px rgba(0,0,0,.55));animation:mbbFloat 7s ease-in-out infinite}
+.mbb .gcov{max-width:230px;margin:26px auto 0;border:1px solid rgba(212,175,55,.4);border-radius:3px;filter:drop-shadow(0 26px 36px rgba(0,0,0,.55));animation:mbbFloat 7s ease-in-out infinite}
 .mbb .tell{text-align:center;color:var(--cream);font-weight:600;font-size:16.5px;margin:26px auto 0;max-width:600px}
 .mbb .tell span{display:block;color:#98917E;font-weight:500;font-size:13px;margin-top:4px}
 .mbb .gl{list-style:none;padding:0;margin:22px 0 26px}
