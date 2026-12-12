@@ -7,7 +7,7 @@ in your Growth Diagnostic"; "keeps independent artists stuck" -> "holds a music 
 "High-Ticket Music Biz Secrets" -> full title. Prices unchanged: $47, $119.94, $19.99 each.
 """
 import os, re, html
-from books import CSS, FONT_LINK, JS, E, SITE, BOOKS, form_css
+from books import CSS, FONT_LINK, JS, E, SITE, BOOKS
 
 ITEMS = [
     ("Build", "six", "Stop shopping for gear. Build a working home studio with what you have, finish songs and finish more work."),
@@ -47,7 +47,7 @@ def top():
     six = "".join(f'<div class="rv"><img src="{BOOKS[k]["cover"]}" alt="{E(BOOKS[k]["title"])}"><small>{E(cat)}</small>'
                   f'<h4>{E(BOOKS[k]["title"])}</h4><p>{E(line)}</p><em>$19.99 sold separately</em></div>' for cat, k, line in ITEMS)
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in FAQ)
-    return f"""{FONT_LINK}<style>{CSS}{LCSS}</style>{form_css("__FORMROW__")}<div class="mbb">
+    return f"""{FONT_LINK}<style>{CSS}{LCSS}</style><div class="mbb">
 <div class="top">Music Biz Manifesto <i>· The Complete Digital Library</i></div>
 <section class="hero"><div class="w">
 <p class="kick rv" style="color:#D4AF37">Six books. One system.</p>
