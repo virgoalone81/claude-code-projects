@@ -65,6 +65,38 @@ def page(key):
 {FOOT}</div>{JS}"""
 
 
+STEPS_CSS = """
+.mbb .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:940px;margin:30px auto 0;text-align:left}
+.mbb .steps div{background:#fff;border:1px solid #EDE4D1;border-radius:6px;padding:24px 24px 20px;box-shadow:0 10px 30px rgba(60,40,10,.05)}
+.mbb .steps b{display:block;font-family:Fraunces,Georgia,serif;font-size:30px;color:#B8923D;line-height:1;margin-bottom:10px}
+.mbb .steps h4{font-weight:700;font-size:16px;color:var(--ink);margin:0 0 6px}
+.mbb .steps p{font-size:15px!important;margin:0;color:var(--ink2)}
+@media (max-width:820px){.mbb .steps{grid-template-columns:1fr}}
+"""
+
+
+def library_ty():
+    return f"""{FONT_LINK}<style>{CSS}{OCSS}{STEPS_CSS}</style><div class="mbb">
+<div class="top">Music Biz Manifesto <i>· The Complete Library</i></div>
+<section class="hero"><div class="w">
+<p class="kick rv" style="color:#D4AF37">Order confirmed</p>
+<h1 class="rv">Your Complete Library <span class="gi">Is Ready.</span></h1>
+<p class="sub rv" data-d="1">Thank you for your order. Your receipt and your login are in your email now. All six books are waiting for you.</p>
+<p class="rv" data-d="2" style="margin-top:26px"><a class="btn" href="{SITE}/school/course/library">Open my library<small>Use the email and password from your login email</small></a></p>
+</div></section>
+<section class="light" style="padding-top:60px"><div class="w center">
+<p class="kick rv">Three steps</p><h2 class="rv">Start Tonight</h2>
+<div class="steps"><div class="rv"><b>01</b><h4>Check your email for your login</h4><p>Your login to the library is in your inbox. Check spam or promotions if you don't see it.</p></div>
+<div class="rv"><b>02</b><h4>Download all six books</h4><p>Each book has its own lesson with a download button. Save them to your phone or computer.</p></div>
+<div class="rv"><b>03</b><h4>Read them in order</h4><p>Start with The Six-Figure Home Recording Blueprint and 12 Producer Secrets. Then The Radio Ready Report and The Mega Manual. Finish with High-Ticket Music Business Secrets and Surviving the Music Business.</p></div></div>
+<div class="offer rv" style="grid-template-columns:1fr"><div><h3>Want Help Putting This To Work?</h3>
+<p>In one 60-minute Breakthrough Session, we look at your music, your assets and where you're stuck. Within 48 hours, you get a written plan with clear steps for your next 30 days.</p>
+<a class="btn" href="{SITE}/book-your-session">Book my Breakthrough Session<small>Private, one-on-one with Terrance Wilburn</small></a></div></div>
+</div></section>
+<section class="darks" style="padding:44px 0 10px"><div class="n center"><p class="rv" style="margin:0">Questions about your order? Email <a href="mailto:info@musicbizmanifesto.com" style="color:#D4AF37;text-decoration:underline">info@musicbizmanifesto.com</a></p></div></section>
+{FOOT}</div>{JS}"""
+
+
 if __name__ == "__main__":
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "optin")
     os.makedirs(out, exist_ok=True)
@@ -73,3 +105,7 @@ if __name__ == "__main__":
         open(os.path.join(out, f"{k}.html"), "w").write(h)
         txt = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(style|script)[^>]*>.*?</\1>", "", h, flags=re.S)))
         print(k, re.findall(r"\b(free|independent|indie|workshop|training|subscribe|musicoach)\b", txt, re.I) or "clean")
+    h = library_ty()
+    open(os.path.join(out, "library-thank-you.html"), "w").write(h)
+    txt = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(style|script)[^>]*>.*?</\1>", "", h, flags=re.S)))
+    print("library-thank-you", re.findall(r"\b(free|independent|indie|workshop|training|subscribe|musicoach)\b", txt, re.I) or "clean")
