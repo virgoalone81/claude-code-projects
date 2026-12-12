@@ -5,8 +5,8 @@ the next step, the checkout; kept as they are, restyled gold). Words come from t
 changes: no "free" (Free Toolkit -> the Toolkit; the course "free for every reader" -> "included
 for every reader", named the Get Heard and Paid minicourse), no "Musicoach", the Full Sail tuition
 source moved under the bottom button (his citation rule), P.P.S. added from the page's own teacher
-line (his P.S. -> P.P.S. rule). The exit box now offers the Growth Diagnostic instead of the
-retired Starter Kit. Price unchanged: $97.
+line (his P.S. -> P.P.S. rule). The old exit box (it offered the retired Starter Kit) is gone.
+A third button (to the checkout, the page's next step) sits at the end, with the source under it. Price unchanged: $97.
 """
 import os, re, html
 from books import CSS, FONT_LINK, JS, E, SITE
@@ -53,7 +53,7 @@ def top():
 def middle():
     books = [
         ("Book 1, The Six-Figure Home Recording Blueprint", "build a working home studio with what you have and finish songs."),
-        ("Book 2, 12 Producer Secrets", "notes, chords, keys, scales and ear training in plain language."),
+        ("Book 2, 12 Producer Secrets", "notes, chords, keys and scales in plain language, and how to train your ear."),
         ("Book 3, The Radio Ready Report", "find your exact listener and write the hook that reaches them."),
         ("Book 4, The Mega Manual on Music Marketing", "one clear message, an offer people understand and 15 sales letters to learn from."),
         ("Book 5, High-Ticket Music Business Secrets", "set a real price, find your first ten buyers and follow a 30-day action plan."),
@@ -102,9 +102,15 @@ def bottom():
 <p class="rv">A music business degree can cost $65,000. Mixing, mastering, cover art and promo for one release can cost more than this textbook. This is $97, once.</p>
 <p class="kick rv" style="color:#D4AF37;margin-top:30px">Why listen to Terrance</p>
 <p class="rv">15 published books, including the six-book Music Biz Manifesto series. First engineer assistant at King of Crunk Studios on Grammy-winning producer Lil Jon's album Crunk Rock (<a href="https://vimeo.com/826905983#t=35m16s" style="color:#D4AF37;text-decoration:underline" target="_blank" rel="noopener">watch the studio footage</a>). B.S. in Music Business from Full Sail University, class valedictorian (<a href="https://www.youtube.com/shorts/vlG0M2lglPI" style="color:#D4AF37;text-decoration:underline" target="_blank" rel="noopener">watch Full Sail announce it</a>). The point is not celebrity. The point is applying what was learned the hard way.</p>
+<p class="center rv" style="margin-top:28px"><a class="btn" href="{SITE}/manifesto-checkout">Get the Textbook E-Book · $97<small>Instant download after purchase</small></a></p>
+<p class="cite center rv">Source: Full Sail University lists $67,000 in tuition for its online B.S. in Music Business (<a href="https://www.fullsail.edu/admissions/tuition-online" target="_blank" rel="noopener">fullsail.edu</a>, November 2026).</p>
 <div class="pps rv"><p><b>P.S.</b> You don't have to spend $65,000 to learn how the music business works. I've personally paid over $140,000 in college tuition to learn what's in this book. Get the Textbook Edition for $97 and read Part 1 tonight.</p>
 <p><b>P.P.S.</b> Teaching a class? Email <a href="mailto:info@musicbizmanifesto.com" style="color:#D4AF37;text-decoration:underline">info@musicbizmanifesto.com</a> for course adoption and bulk orders.</p></div>
-</div></section></div>{JS}"""
+</div></section>
+<div class="foot"><div class="brand">Music Biz Manifesto <i>· Terrance Wilburn</i></div>
+<p>Educational information only. No earnings, fame, audience, streaming, publishing, sales or business outcome is guaranteed. Results depend on execution, market conditions, skill, offer, audience and other factors. Published by VIRGO 81 LLC.</p>
+<a href="{SITE}/about">About</a>·<a href="{SITE}/terms">Terms</a>·<a href="{SITE}/privacy">Privacy</a>·<a href="mailto:info@musicbizmanifesto.com">info@musicbizmanifesto.com</a></div>
+</div>{JS}"""
 
 
 def tail():
@@ -121,7 +127,7 @@ def tail():
 if __name__ == "__main__":
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "textbook")
     os.makedirs(out, exist_ok=True)
-    for name, fn in (("top", top), ("middle", middle), ("bottom", bottom), ("tail", tail)):
+    for name, fn in (("top", top), ("middle", middle), ("bottom", bottom)):
         h = fn()
         open(os.path.join(out, f"{name}.html"), "w").write(h)
         txt = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(style|script)[^>]*>.*?</\1>", "", h, flags=re.S)))
