@@ -2,8 +2,7 @@
 
 Three blocks around the page's two native "GET THE TEXTBOOK E-BOOK  $97" buttons (they go to
 the next step, the checkout; kept as they are, restyled gold). Words come from the current page;
-changes: no "free" (Free Toolkit -> the Toolkit; the course "free for every reader" -> "included
-for every reader", named the Get Heard and Paid minicourse), no "Musicoach", the Full Sail tuition
+changes: no "free" (Free Toolkit -> the Toolkit; the course line is out: the minicourse has been paid since Dec 2), no "Musicoach", the Full Sail tuition
 source moved under the bottom button (his citation rule), P.P.S. added from the page's own teacher
 line (his P.S. -> P.P.S. rule). The old exit box (it offered the retired Starter Kit) is gone.
 A third button (to the checkout, the page's next step) sits at the end, with the source under it. Price unchanged: $97.
@@ -95,8 +94,7 @@ def bottom():
 <li class="rv">Start Here: the whole system in seven parts</li>
 <li class="rv">The 15-week course guide, three projects, a capstone and a rubric</li>
 <li class="rv">The 20-page Classroom Workbook</li>
-<li class="rv">The 90-Day Roadmap, the Toolkit and the one-page review</li>
-<li class="rv">Included for every reader: the Get Heard and Paid minicourse</li></ul>
+<li class="rv">The 90-Day Roadmap, the Toolkit and the one-page review</li></ul>
 <p class="kick rv" style="color:#D4AF37;margin-top:30px">The reading guarantee</p>
 <p class="rv">Read Part 1. If it doesn't show you one thing you're doing wrong in your next release, stop reading.</p>
 <p class="rv">A music business degree can cost $65,000. Mixing, mastering, cover art and promo for one release can cost more than this textbook. This is $97, once.</p>
