@@ -89,9 +89,8 @@ def thanks_page(key):
 
 def button_css(btn_id):
     b = "#" + btn_id
-    return f"""<style>{b}{{background:#100D08!important}}
-{b} a,{b} button{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important}}
-{b} a *,{b} button *{{color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important}}</style>"""
+    return f"""<style>{b}{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important;width:100%!important;max-width:420px!important;margin:0 auto!important;padding:18px 24px!important;box-sizing:border-box!important;display:block!important}}
+{b} *{{color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-size:15px!important}}</style>"""
 
 
 if __name__ == "__main__":
