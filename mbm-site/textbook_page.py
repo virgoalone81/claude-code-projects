@@ -130,3 +130,47 @@ if __name__ == "__main__":
         open(os.path.join(out, f"{name}.html"), "w").write(h)
         txt = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(style|script)[^>]*>.*?</\1>", "", h, flags=re.S)))
         print(name, re.findall(r"\b(free|independent|indie|workshop|training|subscribe|musicoach)\b", txt, re.I) or "clean")
+
+
+# ---- /manifesto-access (page 46447289): textbook order thank-you, around its native download button ----
+from post_pages import PCSS, button_css
+
+
+def access_top():
+    return f"""{FONT_LINK}<style>{CSS}{PCSS}</style>{button_css("__BTNID__")}<div class="mbb">
+<div class="top">Music Biz Manifesto <i>· Textbook Edition</i></div>
+<section class="hero"><div class="w">
+<p class="kick rv" style="color:#D4AF37">Purchase complete · Your e-book is ready</p>
+<h1 class="rv">Good. <span class="gi">Now Use It.</span></h1>
+<p class="sub rv" data-d="1">Your Textbook Edition is confirmed. You just chose to value your education. Now make it pay off: one book at a time, one action at a time.</p>
+<p class="pos rv" data-d="2">Tap the button below. I also emailed you this download link so you can get back to it later.</p>
+</div></section></div>{JS}"""
+
+
+def access_after():
+    return f"""{FONT_LINK}<style>{CSS}{PCSS}</style><div class="mbb">
+<section class="light" style="padding-top:60px"><div class="w center">
+<p class="kick rv">Do this before you close the tab</p>
+<h2 class="rv">Three Moves. <span class="gi">Tonight.</span></h2>
+<div class="steps"><div class="rv"><b>01</b><h4>Download it</h4><p>Don't trust yourself to come back later. Put the file where you actually read.</p></div>
+<div class="rv"><b>02</b><h4>Read Part 1 tonight</h4><p>Start Here shows the whole system. Read until you find the next action. Then stop reading and do it.</p></div>
+<div class="rv"><b>03</b><h4>Work one book at a time</h4><p>One book, one action, then the next. That's how the system pays off.</p></div></div>
+<div class="offer rv" style="grid-template-columns:1fr"><div><h3>Want It Done In 7 Days?</h3>
+<p>The Get Heard and Paid minicourse: seven short modules, all open on day one. Go from songs sitting on your hard drive to your one-page plan in 7 days or less.</p>
+<a class="btn" href="{SITE}/get-heard-and-paid-course">See the minicourse<small>All 7 modules open on day one</small></a></div></div>
+<div class="offer rv" style="grid-template-columns:1fr"><div><h3>Teaching With This Textbook?</h3>
+<p>The course guide is in the front of the book: learning outcomes, a 15-week schedule, three projects, a capstone, a rubric and discussion questions. For course adoption and bulk orders, email <a href="mailto:info@musicbizmanifesto.com" style="color:#9A7623;text-decoration:underline">info@musicbizmanifesto.com</a>.</p></div></div>
+<p class="smallnext rv">Already know too much and still can't decide what to do next? <a href="{SITE}/breakthrough-page">Book a Breakthrough Session.</a></p>
+</div></section>
+<div class="foot"><div class="brand">Music Biz Manifesto <i>· Terrance Wilburn</i></div>
+<p>Educational information only. No earnings or results are guaranteed. Digital sales are final. Published by VIRGO 81 LLC.</p>
+<a href="{SITE}/terms">Terms</a>·<a href="{SITE}/privacy">Privacy</a>·<a href="mailto:info@musicbizmanifesto.com">info@musicbizmanifesto.com</a></div>
+</div>{JS}"""
+
+
+if __name__ == "__main__":
+    for name, fn in (("access-top", access_top), ("access-after", access_after)):
+        h = fn()
+        open(os.path.join(out, f"{name}.html"), "w").write(h)
+        txt = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(style|script)[^>]*>.*?</\1>", "", h, flags=re.S)))
+        print(name, re.findall(r"\b(free|independent|indie|workshop|training|subscribe|musicoach)\b", txt, re.I) or "clean")
