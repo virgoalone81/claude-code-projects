@@ -12,7 +12,9 @@ html.mbs-js .mbs-box{opacity:0;transform:translateY(22px)}
 html.mbs-js .mbs-box.in{opacity:1;transform:none}
 .mbs-box:hover{box-shadow:0 18px 44px rgba(0,0,0,.35)}
 @media (prefers-reduced-motion:reduce){html.mbs-js .mbs-box{opacity:1;transform:none}}
-</style><script>(function(){var d=document.documentElement;d.classList.add('mbs-js');
+[id^="payment-button-"] button,button[id^="payment-button-"]{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;background-size:200% 100%!important;color:#231A03!important;border:0!important;border-radius:4px!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important;transition:background-position .6s,transform .25s,box-shadow .25s!important}
+[id^="payment-button-"] button:hover,button[id^="payment-button-"]:hover{background-position:100% 0!important;transform:translateY(-2px);box-shadow:0 18px 40px rgba(212,175,55,.3)!important}
+[id^="payment-button-"] button *:not(i):not([class^="fa"]):not([class*=" fa-"]):not(svg):not(path),button[id^="payment-button-"] *:not(i):not([class^="fa"]):not([class*=" fa-"]):not(svg):not(path){color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important}</style><script>(function(){var d=document.documentElement;d.classList.add('mbs-js');
 function boxes(){var out=[],rows=document.querySelectorAll('[id^="row-"]');for(var i=0;i<rows.length;i++){var r=rows[i],s=getComputedStyle(r);
 if(parseFloat(s.borderTopWidth)>0&&s.borderTopStyle!=='none'&&r.getBoundingClientRect().height>40)out.push(r)}return out}
 function go(){var b=boxes();if(!b.length)return;for(var i=0;i<b.length;i++)b[i].classList.add('mbs-box');

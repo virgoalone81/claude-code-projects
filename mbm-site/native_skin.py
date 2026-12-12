@@ -4,6 +4,7 @@ It goes in the page's header code, so no block on the page is moved or replaced 
 What it changes: fonts (Fraunces headlines, Montserrat text), the gold gradient button, gold-edged boxes,
 and a fade-up as each box comes into view. If the script can't run, everything stays visible.
 
+Some systeme pages name the pay button "payment-button-..." and others "paymentbutton-...": both are covered.
 __HERO__ is replaced at apply time with the id of the page's big top line (a Text block on some pages).
 Writes out/skin/native-skin.html
 """
@@ -39,7 +40,8 @@ var n=0;(function wait(){if(document.querySelector('[id^="row-"]')||n>60){go();s
 
 
 def skin():
-    return f"<!-- MBM brand skin -->{FONTS}<style>{CSS}</style>{JS}<!-- /MBM brand skin -->"
+    pb = "\n".join(l.replace('paymentbutton-', 'payment-button-') for l in CSS.splitlines() if 'paymentbutton-' in l)
+    return f"<!-- MBM brand skin -->{FONTS}<style>{CSS}{pb}</style>{JS}<!-- /MBM brand skin -->"
 
 
 if __name__ == "__main__":
