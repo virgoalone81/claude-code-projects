@@ -1,0 +1,35 @@
+<!-- MBT timer page: headline + timer style --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+html.mbt-on body{background:radial-gradient(90% 55% at 50% 0%,#2A2110 0%,#0B0B0B 62%) #0B0B0B!important;background-repeat:no-repeat!important;background-attachment:fixed!important;background-color:#0B0B0B!important}
+html.mbt-on #app>div{min-height:0!important}
+html.mbt-on #app>div>div{background:transparent!important;padding:22px 16px 70px!important;width:100%}
+html.mbt-on #app>div>div>div{gap:16px;flex-wrap:nowrap;justify-content:center}
+html.mbt-on #app>div>div>div>div{background:#15120C!important;border:1px solid rgba(212,175,55,.45);border-radius:8px!important;box-shadow:0 18px 44px rgba(0,0,0,.5)!important;width:168px!important;min-width:0!important;box-sizing:border-box!important;height:auto!important;padding:0!important;margin:0!important;overflow:hidden}
+html.mbt-on #app>div>div>div>div>p:first-child{background:transparent!important;color:#F7F1E2!important;font-family:Fraunces,Georgia,serif!important;font-weight:700!important;font-size:76px!important;line-height:1!important;font-variant-numeric:lining-nums tabular-nums;padding:34px 0 26px!important;margin:0!important;text-align:center}
+html.mbt-on #app>div>div>div>div>p:last-child{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 38%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:700!important;font-size:12px!important;letter-spacing:.22em;text-transform:uppercase;padding:12px 0!important;margin:0!important;text-align:center}
+#mbt-head{font-family:Montserrat,Arial,sans-serif;color:#F7F1E2;max-width:780px;margin:0 auto;padding:56px 20px 0;text-align:center;box-sizing:border-box;opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+#mbt-head.in{opacity:1;transform:none}
+#mbt-head *{box-sizing:border-box}
+#mbt-head .k{color:#D4AF37;font-weight:600;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 16px}
+#mbt-head h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:46px;line-height:1.1;margin:0 0 14px;color:#FFFFFF}
+#mbt-head h1 em{font-style:italic;color:#D4AF37}
+#mbt-head .l{font-size:16px;line-height:1.55;color:#CFC5AB;margin:0 auto 14px;max-width:640px}
+#mbt-head ul{list-style:none;padding:0;margin:0 auto 18px;max-width:600px;text-align:left}
+#mbt-head li{position:relative;padding:0 0 10px 30px;font-size:16px;line-height:1.5}
+#mbt-head li:before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:#D4AF37}
+#mbt-head li:after{content:"";position:absolute;left:6px;top:7px;width:5px;height:9px;border:solid #231A03;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#mbt-head .r{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#D4AF37;border:1px solid rgba(212,175,55,.6);padding:11px 18px;border-radius:4px;margin:0}
+@media (max-width:640px){
+ #mbt-head{padding:34px 16px 0}#mbt-head h1{font-size:32px}#mbt-head li,#mbt-head .l{font-size:15px}#mbt-head .r{font-size:12px}
+ html.mbt-on #app>div>div>div{gap:8px}
+ html.mbt-on #app>div>div>div>div{width:20vw!important}
+ html.mbt-on #app>div>div>div>div>p:first-child{font-size:34px!important;padding:18px 0 14px!important}
+ html.mbt-on #app>div>div>div>div>p:last-child{font-size:9px!important;letter-spacing:.08em;padding:9px 0!important}
+}
+@media (prefers-reduced-motion:reduce){#mbt-head{opacity:1;transform:none;transition:none}}
+</style><script>(function(){var R=document.documentElement,L={Days:1,Hours:1,Minutes:1,Seconds:1},HEAD="<p class=\"k\">Radio-Ready Masterclass \u00b7 Terrance Wilburn</p><h1>When This Timer Hits Zero, <em>Your Class Starts.</em></h1><p class=\"l\">Stay right here. Here is what you walk away with:</p><ul><li>Why the right people haven&#x27;t heard you yet, and the move that fixes it</li><li>How to make your home studio sound radio-ready before you buy more gear</li><li>How to keep the rights to everything you make</li></ul><p style=\"margin:0\"><span class=\"r\">Keep this tab open and turn your sound on.</span></p>";
+function timerOn(){var a=document.getElementById('app');if(!a)return false;var p=a.getElementsByTagName('p');if(p.length<8||p.length>12)return false;
+var n=0;for(var i=0;i<p.length;i++){if(L[(p[i].textContent||'').trim()])n++}return n===4}
+function tick(){var a=document.getElementById('app'),h=document.getElementById('mbt-head');
+if(a&&timerOn()){R.classList.add('mbt-on');if(!h){h=document.createElement('div');h.id='mbt-head';h.innerHTML=HEAD;a.parentNode.insertBefore(h,a);setTimeout(function(){h.classList.add('in')},60)}}
+else{R.classList.remove('mbt-on');if(h)h.parentNode.removeChild(h)}}
+if(document.readyState==='complete')tick();else window.addEventListener('load',tick);setInterval(tick,400);})();</script>
