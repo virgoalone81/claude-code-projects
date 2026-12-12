@@ -60,7 +60,7 @@ def snippet(key):
 {on} body{{background:{s['bg']}!important;background-repeat:no-repeat!important;background-attachment:fixed!important;background-color:#0B0B0B!important}}
 {on} #app>div{{min-height:0!important}}
 {on} #app>div>div{{background:transparent!important;padding:22px 16px 70px!important;width:100%}}
-{on} #app>div>div>div{{gap:16px;flex-wrap:nowrap;justify-content:center}}
+{on} #app>div>div>div{{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:stretch!important;gap:16px;margin:0 auto!important;width:auto!important;max-width:100%}}
 {card}{{background:{s['card']}!important;border:1px solid rgba(212,175,55,.45);border-radius:8px!important;box-shadow:0 18px 44px rgba(0,0,0,.5)!important;width:168px!important;min-width:0!important;box-sizing:border-box!important;height:auto!important;padding:0!important;margin:0!important;overflow:hidden}}
 {card}>p:first-child{{background:transparent!important;color:{s['cream']}!important;font-family:{s['num_font']}!important;font-weight:700!important;font-size:76px!important;line-height:1!important;font-variant-numeric:lining-nums tabular-nums;padding:34px 0 26px!important;margin:0!important;text-align:center}}
 {card}>p:last-child{{background:linear-gradient(110deg,#9A7623 0%,{s['gold']} 38%,#F3E2A6 60%,{s['gold']} 80%,#9A7623 100%)!important;color:{s['dark']}!important;font-family:{s['body_font']}!important;font-weight:700!important;font-size:12px!important;letter-spacing:.22em;text-transform:uppercase;padding:12px 0!important;margin:0!important;text-align:center}}
