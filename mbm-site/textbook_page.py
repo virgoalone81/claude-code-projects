@@ -33,7 +33,7 @@ XCSS = """
 def btn_css(ids):
     sel = ",".join("#" + i for i in ids)
     sel_in = ",".join("#" + i + " *" for i in ids)
-    return f"""<style>{sel}{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important;width:100%!important;max-width:440px!important;margin:0 auto!important;padding:18px 24px!important;box-sizing:border-box!important;display:block!important}}
+    return f"""<style>{sel}{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important;width:100%!important;max-width:440px!important;margin:8px auto 44px!important;padding:18px 24px!important;box-sizing:border-box!important;display:block!important}}
 {sel_in}{{color:#231A03!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-size:15px!important}}</style>"""
 
 
