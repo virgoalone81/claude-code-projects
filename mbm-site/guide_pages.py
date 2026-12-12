@@ -263,6 +263,8 @@ def form_css(form_id):
     f = "#" + form_id
     return f"""<style>
 {f}{{background:#fff!important;border:1px solid #E1D4B8!important;border-radius:8px!important;box-shadow:0 18px 44px rgba(60,40,10,.08)!important;max-width:560px!important;margin:0 auto!important}}
+@media (max-width:640px){{{f}{{width:calc(100% - 32px)!important}}}}
+{f} button,{f} button *{{font-size:14px!important;line-height:1.3!important}}
 {f} input{{box-sizing:border-box!important;border:1px solid #DCCFB2!important;border-radius:4px!important;font-family:Montserrat,Arial,sans-serif!important;font-size:16px!important;background:#fff!important;color:#221D12!important}}
 {f} input:focus{{outline:none!important;border-color:#B8923D!important;box-shadow:0 0 0 3px rgba(212,175,55,.2)!important}}
 {f} button{{background:linear-gradient(110deg,#9A7623 0%,#D4AF37 35%,#F3E2A6 60%,#D4AF37 80%,#9A7623 100%)!important;color:#231A03!important;border:0!important;border-radius:4px!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:800!important;letter-spacing:.1em!important;text-transform:uppercase!important;box-shadow:0 14px 34px rgba(212,175,55,.22)!important}}
