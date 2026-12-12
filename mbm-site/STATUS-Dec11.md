@@ -101,3 +101,9 @@ This follows claude/MBM-Scored-Guides-Status.md. The Starter Kit row there (5223
 - Slip fixed: a save with a missing commit id put "404: Not Found" in the /manifesto bottom block for ~15 s at 9:58 PM. Helper __ghFetchText (localStorage __ghFetchTextSrc) now guards every GitHub fetch in __guideApplySrc, __postApplySrc, __rawPageApplySrc, __ebookApplySrc; it blocked a second bad save at 10:05.
 - Fact found: the textbook page's old "Free for every reader: the online course" line was outdated (minicourse paid since Dec 2); removed.
 - Next: /breakthrough-page, /book-your-session, /breakthrough-ty1, /masterclass + /6901897a (native elements: style via page CSS), /library (offer form, 142 KB block), /series, /faq, /about, /music-business-scorecard + /music-business-score, /studio-session + download, TOCS/Blueprint pages, HOT BEATS pages; then sequences + sheet logs.
+
+## Update Dec 11, 11:10 PM ET
+- Done since 10:15: /library (library_page.py, Change Log 511), /about (about_page.py + its schema: course now paid at /get-heard-and-paid-course, FAQ data matches; Change Log 512), /series hub (series_page.py, Change Log 513), /music-business-scorecard + /music-business-score (native_skin.py header skin; scorecard iframe re-themed navy/orange -> black/gold; Change Log 514).
+- New helper in his Chrome: __skinApply(pid, commit) (localStorage __skinApplySrc) puts out/skin/native-skin.html in a page's header code between <!-- MBM brand skin --> markers. For pages built from systeme blocks (checkouts, two-column order forms). Leaves icon fonts alone.
+- Order-form CSS on shared rows: style native Field/PaymentButton/Agreement by element id, and center Field inputs with div:has(> #field-id). Never pad the shared row.
+- Next: /studio-session + download, TOCS/Blueprint pages, HOT BEATS pages, /breakthrough-page group, /masterclass group, /faq; then sequences + sheet logs.
