@@ -38,6 +38,7 @@ TCSS = """
 .mbb .pick h4{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:20px;color:var(--ink);margin:0 0 6px}
 .mbb .pick p{font-size:14.5px!important;color:var(--ink2);flex:1}
 .mbb .pick .btn{display:block;padding:14px 16px;font-size:12.5px}
+.mbb .pick .btn small{color:#3B2E0A;letter-spacing:.04em;text-transform:none;font-size:11px;font-weight:600}
 @media (max-width:900px){.mbb .steps,.mbb .picks{grid-template-columns:1fr}}
 """
 
