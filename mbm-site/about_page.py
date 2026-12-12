@@ -91,7 +91,7 @@ def page():
 <p class="kick rv" style="color:#D4AF37">About</p>
 <h1 class="rv">About Terrance Wilburn and <span class="gi">The Music Biz Manifesto</span></h1>
 <p class="sub rv" data-d="1">{E(LEAD)}</p>
-<a class="btn rv" data-d="2" href="{SITE}/manifesto">See the textbook edition<small>All six books in one volume</small></a>
+<p class="rv" data-d="2" style="margin-top:28px"><a class="btn" href="{SITE}/manifesto">See the textbook edition<small>All six books in one volume</small></a></p>
 </div></section>
 <section class="light"><div class="w center">
 <p class="kick rv">At a glance</p><h2 class="rv">Quick Facts</h2>
