@@ -150,6 +150,26 @@ GUIDES = {
         loss="Or picture a good song out on a Friday, and gone by Monday.",
         ps="Check your next release against all seven tonight.",
         pps="Send it to your inbox now, before your release date gets close."),
+    "diagnostic": dict(
+        guide="The Growth Diagnostic", book=None, cover="diagnostic",
+        h1=["Get The Growth Diagnostic And See ", ("Where Your Growth Is Leaking",)],
+        sub2="Fix The Right Limit First",
+        objection="If you've tried to fix everything at once before, that's why it felt slow. One limit at a time is how winners keep winning.",
+        sub="Six areas. One score. The one limit to fix first.",
+        inside=[("Reach", "The right buyers know your name, not just more people."),
+                ("Marketing", "Your marketing turns attention into sales, not just likes."),
+                ("Ownership", "Every master, split, file and buyer contact in your name, on paper."),
+                ("Pricing", "Your price fits the buyer you have now."),
+                ("Production", "You deliver at a high level, on time, every time."),
+                ("Craft", "You know why the hits work, not just that they do.")],
+        pain="You're already winning. Work goes out. People pay for it.",
+        agitate="But growth stalls at one limit, and it's rarely the one you're working on. You push harder on reach while ownership leaks, or polish the sound while the price stays low.",
+        pull=("Growth stalls at one limit. ", "Find it first."),
+        turn="The Growth Diagnostic scores all six areas in one sitting and shows the one limit to fix first.",
+        future="Picture next quarter with your biggest limit fixed and every other area pulling in the same direction.",
+        loss="Or picture it with the same leak, and more effort poured on top.",
+        ps="Score yourself tonight. Your lowest area is your next move.",
+        pps="It takes one sitting. Send it to your inbox now."),
 }
 
 
@@ -191,11 +211,11 @@ def label_for(g):
 
 def top(key):
     g = GUIDES[key]
-    b = BOOKS[g["book"]]
+    b = BOOKS[g["book"]] if g["book"] else {"title": "Music Biz Manifesto"}
     return f"""{FONT_LINK}<style>{CSS}{EXTRA_CSS}</style>{form_css("__FORMID__")}<div class="mbb">
 <div class="top">Music Biz Manifesto <i>· {E(g['guide'])}</i></div>
 <section class="hero g"><div class="w">
-<p class="kick rv" style="color:#D4AF37">From {E(b['title'])} · Terrance Wilburn</p>
+<p class="kick rv" style="color:#D4AF37">{"Music business growth advisory" if not g["book"] else "From " + E(b["title"])} · Terrance Wilburn</p>
 <h1 class="rv">{h1(g['h1'])}</h1>
 <p class="sub rv" data-d="1">{E(g['sub'])}</p>
 <img class="gcov rv" data-d="2" src="{COVERS[g['cover']]}" alt="{E(g['guide'])} by Terrance Wilburn">
@@ -205,7 +225,7 @@ def top(key):
 
 def after(key):
     g = GUIDES[key]
-    b = BOOKS[g["book"]]
+    b = BOOKS[g["book"]] if g["book"] else {"title": "Music Biz Manifesto"}
     lis = "".join(f"<li class=\"rv\"><b>{E(n)}.</b> {E(d)}</li>" for n, d in g["inside"])
     revs = "".join(f'<div class="rev rv"><div class="st">★★★★★</div><p>“{E(q)}”</p><small>{E(n)}<i>{E(c)}</i></small></div>' for q, n, c in REVIEWS)
     return f"""{FONT_LINK}<style>{CSS}{EXTRA_CSS}</style><div class="mbb">
@@ -220,7 +240,7 @@ def after(key):
 <p class="rv">{E(g['objection'])}</p>
 <p class="rv"><b>Enter your first name and email in the box above, and I'll send {E(g['guide'])} to you right away.</b></p>
 <div class="center rv">{btn("Get instant access now")}</div>
-<p class="sig rv">Terrance Wilburn</p><p class="sigt rv">Author of {E(b['title'])}</p>
+<p class="sig rv">Terrance Wilburn</p><p class="sigt rv">{"Music Biz Manifesto" if not g["book"] else "Author of " + E(b["title"])}</p>
 </div></section>
 <section class="light2"><div class="w">
 <div class="center"><p class="kick rv">From readers</p><h2 class="rv">Here's What People Are Saying</h2></div>
