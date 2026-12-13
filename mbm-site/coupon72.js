@@ -35,6 +35,7 @@ var u={};['d','h','m','s'].forEach(function(k){u[k]=d.querySelector('[data-u="'+
 u.d.textContent=p(Math.floor(s/86400));u.h.textContent=p(Math.floor(s%86400/3600));u.m.textContent=p(Math.floor(s%3600/60));u.s.textContent=p(s%60);setTimeout(tick,1000)})()}
 /* show $97 where the page states today's price */
 function prices(){var t=document.querySelectorAll('.tk-price');for(var i=0;i<t.length;i++)t[i].innerHTML='$97 <s style="font-size:.42em;opacity:.55;vertical-align:middle">$247</s>';
+var dp=document.querySelectorAll('[data-price]');for(var q=0;q<dp.length;q++)dp[q].textContent='$97';
 var l=document.querySelectorAll('.tk-label');for(var j=0;j<l.length;j++)l[j].textContent='Get Heard and Paid · Your price for 72 hours';
 var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,list=[];while(n=w.nextNode()){if(n.parentNode&&/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;if(n.nodeValue.indexOf('$247')>-1&&!(n.parentNode.closest&&n.parentNode.closest('.mbm-tick,[id^="offerprice"],[id^="offer-price"]')))list.push(n)}
 list.forEach(function(x){x.nodeValue=x.nodeValue.replace(/\$247(,? one time)/g,'$$97$1').replace(/costs \$247/g,'is $$97 for 72 hours').replace(/payment of \$247/g,'payment of $$97').replace(/for \$247/g,'for $$97')})}
