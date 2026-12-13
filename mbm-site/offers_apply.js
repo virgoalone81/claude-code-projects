@@ -53,7 +53,7 @@ async (o) => {
     padding: { paddingTop: 20, paddingLeft: 24, paddingRight: 24, paddingBottom: 20 },
     mobilePadding: { paddingTop: 18, paddingLeft: 14, paddingRight: 14, paddingBottom: 18 },
     margin: { marginTop: 0, marginLeft: 0, marginRight: 0, marginBottom: 0 },
-    subText: o.sub || 'It goes on the order you just placed', subTextColor: 'rgba(35, 26, 3, 0.75)', subTextFontSize: 13,
+    subText: o.sub || '', subTextColor: 'rgba(35, 26, 3, 0.75)', subTextFontSize: 13,
   });
   Object.assign(dg, {
     text: o.disagree, background: 'rgba(0, 0, 0, 0)', textColor: 'rgba(140, 132, 111, 1)',

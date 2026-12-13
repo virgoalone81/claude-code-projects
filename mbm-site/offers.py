@@ -76,6 +76,7 @@ body{background:#100D08!important}
 #__DISAGREE__,#__DISAGREE__ *{color:#8C846F!important;font-family:Montserrat,Arial,sans-serif!important;font-weight:500!important;text-transform:none!important;letter-spacing:.02em!important;text-decoration:underline!important}
 #__ROW__{display:flex!important;flex-direction:column!important;align-items:center!important;gap:6px;max-width:620px;margin:0 auto!important}
 #__ROW__>div{width:100%!important;max-width:100%!important;flex:0 0 auto!important}
+@media (max-width:520px){#__AGREE__,#__AGREE__ *{letter-spacing:.06em!important;font-size:14px!important}}
 </style>"""
 
 MC_MODULES = [
