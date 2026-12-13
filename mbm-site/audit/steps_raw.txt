@@ -1,0 +1,183 @@
+7887545|26480951|order_thank_you_page|47607599|music-business-score|Music Business Score results (quiz)
+7887545|26480950|offer-form|47607598|music-business-scorecard|Music Business Scorecard order ($7)
+7819666|26230417|opt_in_thank_you_page|46867712|4-artist-problems-watch|4 artist problems: watch
+7819666|26230416|squeeze|46867711|4-artist-problems|4 artist problems: sign-up
+7819666|26227919|opt_in_thank_you_page|46860869|3-secrets-watch|Training watch page
+7819666|26227918|squeeze|46860867|3-secrets|3 Secrets video sign-up
+7816036|26350505|info_page|47222251|10e5c9f4|Old link forward: 10e5c9f4
+7816036|26350500|info_page|47222245|bc465aaa|Old link forward: bc465aaa
+7816036|26350490|info_page|47222234|8f909f11|Old link forward: 8f909f11
+7816036|26350136|downsell|47220990|solo-creator-blueprint-offer|Minicourse downsell: Blueprint PDF ($17)
+7816036|26350135|upsell|47220988|overworked-creator-system-offer|Minicourse upsell: The Overworked Creator System ($67)
+7816036|26350134|upsell|47220987|complete-digital-library-offer|Minicourse OTO 1: Complete Digital Library ($27)
+7816036|26344719|order_thank_you_page|47204400|get-heard-and-paid-97-welcome|Paid course: welcome
+7816036|26344717|offer-form|47204398|get-heard-and-paid-97|Paid course: checkout
+7816036|26344714|sales_page|47204397|get-heard-and-paid-course|Paid course: sales page
+7816036|26237110|info_page|46902644|mbm-levels|mbm-levels (community level map)
+7816036|26144940|squeeze|46631989|parent-consent|Parent consent
+7816036|26144330|squeeze|46630351|course-feedback|Course feedback
+7816036|26002410|squeeze|46240735|independent-artist-course|Free Course Sign-up
+7805268|26226718|info_page|46857304|topdog-lm|topdog-lm
+7805268|26226580|info_page|46856922|topdog|topdog
+7805268|26226579|info_page|46856921|topdog-email|topdog-email
+7805268|26226578|info_page|46856920|topdog-threads|topdog-threads
+7805268|26226577|info_page|46856919|topdog-fb|topdog-fb
+7805268|26226576|info_page|46856918|topdog-ig|topdog-ig
+7805268|26226575|info_page|46856917|topdog-tt|topdog-tt
+7805268|26226573|info_page|46856914|topdog-short|topdog-short
+7805268|26226564|info_page|46856900|topdog-yt|topdog-yt
+7805268|26174533|opt_in_thank_you_page|46714259|release-mistakes-thanks|7 release mistakes - thank you
+7805268|26174532|squeeze|46714257|release-mistakes|7 release mistakes
+7803992|26170708|order_thank_you_page|46702620|make-more-songs-all-access-welcome|All Access welcome
+7803992|26170707|order_thank_you_page|46702619|make-more-songs-vip-welcome|VIP welcome
+7803992|26170706|sales_page|46702618|make-more-songs|Tickets
+7803992|26170705|offer-form|46702616|make-more-songs-all-access|All Access checkout
+7803992|26170704|offer-form|46702615|make-more-songs-vip|VIP checkout
+7803992|26170106|order_thank_you_page|46701000|make-more-songs-general-welcome|General Admission welcome
+7803992|26170104|offer-form|46700998|make-more-songs-general|General Admission checkout
+7800516|26488828|info_page|47626278|weekly-call|Old link forward: weekly-call
+7800516|26350492|info_page|47222236|6b908d70|Old link forward: 6b908d70
+7800516|26306858|order_thank_you_page|47097772|day5-move-up-all-access-welcome|Day 5 move-up welcome (All Access)
+7800516|26306857|offer-form|47097771|day5-move-up-all-access|Day 5 move-up checkout (All Access)
+7800516|26306856|order_thank_you_page|47097757|day5-move-up-vip-welcome|Day 5 move-up welcome (VIP)
+7800516|26306855|offer-form|47097756|day5-move-up-vip|Day 5 move-up checkout (VIP)
+7800516|26170107|order_thank_you_page|46701001|day5-move-up-ga-welcome|Day 5 move-up welcome (GA)
+7800516|26170105|offer-form|46700999|day5-move-up-ga|Day 5 move-up checkout (GA)
+7800516|26157803|info_page|46667938|founding-spots-filled|Founding spots filled
+7800516|26157793|order_thank_you_page|46667894|30day-founding-welcome|Founding artist welcome
+7800516|26157792|offer-form|46667893|30day-founding|Founding artist checkout
+7800516|25784203|squeeze|45669867|30day-wkly-call|Book Your Weekly Call
+7800516|25784200|order_thank_you_page|45669859|30day-welcome|Welcome
+7800516|25784191|offer-form|45669844|30day-join|Join The 30-Day Artist
+7800516|25769508|sales_page|45632993|30-day-artist|The 30-Day Artist
+7778827|26077930|order_thank_you_page|46447289|manifesto-access|manifesto-access
+7778827|26077927|offer-form|46447286|manifesto-checkout|manifesto-checkout
+7778827|26077919|sales_page|46447278|manifesto|manifesto
+7756732|26350493|info_page|47222237|d9592cf1|Old link forward: d9592cf1
+7756732|25996519|opt_in_thank_you_page|46225826|studio-session-download|Studio session download
+7756732|25996518|squeeze|46225825|studio-session|Studio session opt-in
+7754525|26350501|info_page|47222246|b133ce5e|Old link forward: b133ce5e
+7754525|26350494|info_page|47222238|1205b4ae|Old link forward: 1205b4ae
+7754525|25990663|info_page|46208820|partners-tools|partner-tools
+7754525|25990660|opt_in_thank_you_page|46208819|partners-welcome|partner-welcome
+7754525|25988768|squeeze|46203459|partners|Partners
+7745647|25995112|order_thank_you_page|46221122|tocs-access|TOCS Access
+7745647|25994299|order_thank_you_page|46218994|blueprint-access-7k4q|Blueprint Access
+7745647|25994298|offer-form|46218992|solo-creator-blueprint|Blueprint Order Page
+7745647|25956166|offer-form|46116711|overworked-creator-system|TOCS Order Form
+7740872|26350509|info_page|47222255|89c5a833|Old link forward: 89c5a833
+7740872|26350506|info_page|47222252|ceb9dd7b|Old link forward: ceb9dd7b
+7740872|26350502|info_page|47222248|511483eb|Old link forward: 511483eb
+7740872|26350495|info_page|47222239|73405267|Old link forward: 73405267
+7740872|26319256|opt_in_thank_you_page|47132732|hot-beats-vol-x|HOT BEATS Vol. X (beats page)
+7740872|26319252|opt_in_thank_you_page|47132718|free-beats-unlocked|Beats download page
+7740872|26319251|squeeze|47132717|free-beats|Beats opt-in
+7740872|25995178|order_thank_you_page|46221348|album-pack-unlocked|Album Pack - Thank You
+7740872|25995177|order_thank_you_page|46221346|ep-pack-unlocked|EP Pack - Thank You
+7740872|25995176|order_thank_you_page|46221345|producer-pack-unlocked|Producer Pack - Thank You
+7740872|25995174|order_thank_you_page|46221343|studio-folder-unlocked|Studio Folder - Thank You
+7740872|25981881|offer-form|46184673|album-pack|Album Pack Order
+7740872|25981869|offer-form|46184656|ep-pack|EP Pack Order
+7740872|25981849|offer-form|46184508|producer-pack|Producer Pack Order
+7740872|25981776|offer-form|46184266|studio-folder|Studio Folder Order
+7740872|25941202|order_thank_you_page|46075017|vault-private-call|Vault Private Call
+7740872|25940932|order_thank_you_page|46074299|order-confirmed|Thank You Page
+7740872|25939727|offer-form|46071185|the-vault|The Vault
+7740872|25938640|sales_page|46068566|hot-beats|HOT BEATS Store
+7740872|25938631|offer-form|46069881|claim-your-beat|Order Form
+7732298|26350497|info_page|47222241|5277104a|Old link forward: 5277104a
+7732298|25912230|squeeze|45996391|frequency-quiz|Frequency Opt-in
+7732298|25908443|opt_in_thank_you_page|45985961|frequency-quiz-results|Frequency results
+7692134|25769192|opt_in_thank_you_page|45632338|case-study-ty|Case Study Thank You
+7692134|25769174|squeeze|45632305|case-study-optin|Case Study Opt-in
+7662301|26234072|squeeze|46889049|graduate-call|15-minute graduate call
+7662301|26174615|squeeze|46714410|get-heard-and-paid-b|Get Heard and Paid kit (B)
+7662301|26134973|opt_in_thank_you_page|46602439|get-heard-and-paid-thanks|Get Heard and Paid kit - thank you
+7662301|26134970|squeeze|46602437|get-heard-and-paid|Get Heard and Paid kit
+7662301|26098191|info_page|46506590|faq|FAQ
+7662301|26097373|info_page|46504555|day1|day1
+7662301|26096368|info_page|46501731|about|About
+7662301|25671680|order_thank_you_page|45236595|ty|Growth Diagnostic thank you
+7662301|25662233|squeeze|45214402||Home page
+7646733|25911381|link_in_bio|45993429|session-policy|Session Policy
+7646733|25706013|offer-form|45328449|book-your-session|Book Your Session
+7646733|25674459|order_thank_you_page|45244520|breakthrough-ty1|Breakthrough thank you
+7646733|25605728|squeeze|45067400|breakthrough-page|Breakthrough Page
+7646733|25605683|link_in_bio|45067351|privacy|Privacy policy
+7646733|25605666|link_in_bio|45067325|terms|terms
+7645766|26350711|info_page|47222988|music-biz-manifesto-series-on-amazon|Store link: series on Amazon
+7645766|26017925|info_page|46280545|series|Series
+7645766|25826261|order_thank_you_page|45778453|library-thank-you|Library - Thank You
+7645766|25672213|offer-form|45238002|library|Library
+7645766|25602149|squeeze|45058782|master-starter-kit|Master Starter Kit
+7642161|25824403|sales_page|45773387|producer-secrets-free-guide|12PS guide opt-in
+7642161|25824402|order_thank_you_page|45773386|producer-secrets-thanks|PB 12PS Thank you
+7642161|25824401|downsell|45773385|producer-secrets-tocs-pdf|PB 12PS Planner downsell
+7642161|25824400|upsell|45773384|producer-secrets-tocs|PB 12PS Minicourse upsell
+7642161|25824399|offer-form|45773383|producer-secrets-paperback|PB 12PS Order
+7642161|25598739|downsell|45049449|12producersecrets-downsell|EB 12PS Planner downsell
+7642161|25589090|order_thank_you_page|45025429|12producersecrets-access|EB 12PS Thank you
+7642161|25589089|upsell|45025428|12producersecrets-oto|EB 12PS Minicourse upsell
+7642161|25589088|offer-form|45025426|12producersecrets-checkout|EB 12PS Checkout
+7642161|25589087|sales_page|45025424|producer-secrets-book|12PS Sales page
+7642161|25589086|squeeze|45025423|12producersecrets|12PS Opt-in
+7642154|25824398|sales_page|45773381|six-figure-free-guide|Six-Figure guide opt-in
+7642154|25824397|order_thank_you_page|45773380|six-figure-thanks|PB Six-Figure Thank you
+7642154|25824396|downsell|45773379|six-figure-tocs-pdf|PB Six-Figure Planner downsell
+7642154|25824395|upsell|45773378|six-figure-tocs|PB Six-Figure Minicourse upsell
+7642154|25824394|offer-form|45773377|six-figure-paperback|PB Six-Figure Order
+7642154|25599218|downsell|45050775|six-figure-downsell|EB Six-Figure Planner downsell
+7642154|25589070|order_thank_you_page|45025379|six-figure-access|EB Six-Figure Thank you
+7642154|25589069|upsell|45025378|six-figure-oto|EB Six-Figure Minicourse upsell
+7642154|25589068|offer-form|45025377|six-figure-checkout|EB Six-Figure Checkout
+7642154|25589066|sales_page|45025375|home-recording-blueprint-book|Six-Figure Sales page
+7642154|25589065|squeeze|45025374|six-figure|Six-Figure Opt-in
+7641969|25814374|sales_page|45747304|high-ticket-free-guide|High-Ticket guide opt-in
+7641969|25814373|order_thank_you_page|45747303|high-ticket-thanks|PB High-Ticket Thank you
+7641969|25814372|downsell|45747302|high-ticket-tocs-pdf|PB High-Ticket Planner downsell
+7641969|25814371|upsell|45747301|high-ticket-tocs|PB High-Ticket Minicourse upsell
+7641969|25814369|offer-form|45747299|high-ticket-paperback|PB High-Ticket Order
+7641969|25599028|downsell|45050389|high-ticket-downsell|EB High-Ticket Planner downsell
+7641969|25588397|order_thank_you_page|45023706|high-ticket-access|EB High-Ticket Thank you
+7641969|25588396|upsell|45023705|high-ticket-oto|EB High-Ticket Minicourse upsell
+7641969|25588395|offer-form|45023704|high-ticket-checkout|EB High-Ticket Checkout
+7641969|25588394|sales_page|45023703|high-ticket-music-book|High-Ticket Sales page
+7641969|25588393|squeeze|45023702|high-ticket|High-Ticket Opt-in
+7641234|26350708|info_page|47222987|surviving-the-music-business-on-amazon|Store link: Surviving on Amazon
+7641234|25824384|sales_page|45773363|surviving-free-guide|Surviving guide opt-in
+7641234|25824383|order_thank_you_page|45773362|surviving-thanks|PB Surviving Thank you
+7641234|25824382|downsell|45773360|surviving-tocs-pdf|PB Surviving Planner downsell
+7641234|25824381|upsell|45773359|surviving-tocs|PB Surviving Minicourse upsell
+7641234|25824380|offer-form|45773358|surviving-paperback|PB Surviving Order
+7641234|25598973|downsell|45050277|survivingdownsell|EB Surviving Planner downsell
+7641234|25585512|order_thank_you_page|45016152|surviving-access|EB Surviving Thank you
+7641234|25585511|upsell|45016151|surviving-oto|EB Surviving Minicourse upsell
+7641234|25585510|offer-form|45016150|surviving-checkout|EB Surviving Checkout
+7641234|25585509|sales_page|45016149|survive-music-business-book|Surviving Sales page
+7641234|25585508|squeeze|45016148|surviving|Surviving Opt-in
+7640021|25824393|sales_page|45773374|mega-manual-free-guide|Mega guide opt-in
+7640021|25824392|order_thank_you_page|45773373|mega-manual-thanks|PB Mega Thank you
+7640021|25824391|downsell|45773372|mega-manual-tocs-pdf|PB Mega Planner downsell
+7640021|25824390|upsell|45773371|mega-manual-tocs|PB Mega Minicourse upsell
+7640021|25824388|offer-form|45773370|mega-manual-paperback|PB Mega Order
+7640021|25598917|downsell|45050126|music-marketingdownsell|EB Mega Planner downsell
+7640021|25581231|order_thank_you_page|45004911|music-marketing-access|EB Mega Thank you
+7640021|25581226|upsell|45004899|music-marketing-oto|EB Mega Minicourse upsell
+7640021|25581222|offer-form|45004892|music-marketing-checkout|EB Mega Checkout
+7640021|25581214|sales_page|45004867|music-marketing-book|Mega Sales page
+7640021|25581203|squeeze|45004843|music-marketing|Mega Opt-in
+7618014|25853791|sales_page|45844215|free|Free Ads Redirect
+7618014|25853749|sales_page|45843899|card|Postcard Redirect
+7618014|25820134|squeeze|45762543|radio-ready-free-guide|Radio guide opt-in
+7618014|25692761|sales_page|45294360|mag|Magazine Redirect
+7618014|25690778|offer-form|45289373|radio-ready-paperback-b|PB Radio Order B
+7618014|25674888|order_thank_you_page|45245534|radio-ready-thanks|PB Radio Thank you
+7618014|25674887|downsell|45245533|radio-ready-tocs-pdf|PB Radio Planner downsell
+7618014|25674886|upsell|45245532|radio-ready-tocs|PB Radio Minicourse upsell
+7618014|25674885|offer-form|45245531|radio-ready-paperback|PB Radio Order
+7618014|25529031|downsell|44608462|radio-downsell|EB Radio Planner downsell
+7618014|25507455|order_thank_you_page|44554538|radio-thankyou|EB Radio Thank you
+7618014|25507451|upsell|44554519|radio-upsell|EB Radio Minicourse upsell
+7618014|25507445|offer-form|44554482|radio-order|EB Radio Checkout
+7618014|25507375|sales_page|44554317|radio-ready-book|Radio Sales page
+7618014|25506346|squeeze|44552134|radio-ready|Radio Opt-in
