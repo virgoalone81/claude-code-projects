@@ -61,7 +61,8 @@ OCSS = r"""
 
 .mbb section.darks:last-of-type{padding-bottom:28px}
 .mbb .prog{flex-wrap:nowrap}
-@media (max-width:520px){.mbb .prog span{font-size:9px;letter-spacing:.1em;padding:7px 9px;white-space:nowrap}}
+@media (max-width:520px){.mbb .prog span{font-size:10px;letter-spacing:.14em;padding:8px 14px;white-space:nowrap}.mbb .prog span i{display:none}.mbb .prog span:after{content:attr(data-s)}}
+.mbb .prog span i{font-style:normal}
 @media (max-width:820px){.mbb .prod{grid-template-columns:1fr;text-align:center}.mbb .prod .seal{max-width:120px;margin:0 auto}
 .mbb .covers{grid-template-columns:repeat(3,1fr);max-width:360px}.mbb .mods li{grid-template-columns:48px 1fr}.mbb .ohero{padding:26px 0 48px}}
 """
@@ -92,11 +93,15 @@ def h1(a, b):
     return f'{E(a)}<span class="gi">{E(b)}</span>'
 
 
+SHORT = {"Order complete": "Ordered", "Minicourse unlocked": "Unlocked", "One-time add-on": "Add-on",
+         "Your access": "Access", "Last step: the Planner": "Last step", "Last step: the Blueprint": "Last step"}
+
+
 def prog(steps, now):
     out = []
     for i, s in enumerate(steps):
         cls = "done" if i < now else ("now" if i == now else "")
-        out.append(f'<span class="{cls}">{E(s)}</span>')
+        out.append(f'<span class="{cls}" data-s="{E(SHORT.get(s, s))}"><i>{E(s)}</i></span>')
     return f'<div class="prog">{"".join(out)}</div>'
 
 
@@ -198,7 +203,7 @@ def library_oto():
     return page(
         top,
         ("Your minicourse is unlocked · one thing before you go", h1("The Minicourse Is Yours. ", "Add The Whole Library.")),
-        "All six Music Biz Manifesto e-books, the books behind every module, in one download.",
+        "All six Music Biz Manifesto e-books in one download.",
         f'<div class="covers rv" data-d="2">{covers}</div>',
         ["The minicourse shows you the moves. The books show you why each move works, and what to do when one gets hard."],
         ["A move you don't fully understand is a move you stop making. <b>The first hard week is where most plans quietly end.</b>"],
@@ -210,7 +215,7 @@ def library_oto():
         [("All six e-books", "Surviving, Radio Ready, Mega Manual, 12 Producer Secrets, High-Ticket and Six-Figure"),
          ("Instant download", "Read on your phone, tablet or computer"),
          ("Yours to keep", "")],
-        "Next time a module raises a question, you open the book behind it and have your answer in two minutes.",
+        "Next time a move gets hard, you open the book on your phone and read why it works, that same night.",
         "$47", "$119.94", "All six e-books · One payment", "Bought one by one, these six e-books cost $119.94 ($19.99 each). Here, all six are $47. You keep your minicourse either way.",
         "Click the gold button. It goes on the order you just placed.",
     )
