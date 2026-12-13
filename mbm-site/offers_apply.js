@@ -67,7 +67,10 @@ async (o) => {
   c.seo = Object.assign({}, c.seo || {}, { title: o.seo, index: false });
   info.agree = ag.htmlAttrId; info.row = row.htmlAttrId; info.kids = mainCol.childIds.map(id => E[id].type).join(',');
   if (o.dry) { window.__offerDry = c; return info }
-  if (!localStorage.getItem('__mbm_offer_backup_' + o.pid)) localStorage.setItem('__mbm_offer_backup_' + o.pid, raw);
+  // backup the original page JSON once, in IndexedDB (localStorage is full)
+  await new Promise((ok, bad) => { const q = indexedDB.open('mbm_backups', 1); q.onupgradeneeded = () => q.result.createObjectStore('pages');
+    q.onerror = () => bad(q.error); q.onsuccess = () => { const db = q.result, tx = db.transaction('pages', 'readwrite'), st = tx.objectStore('pages');
+      const k = 'offer_' + o.pid; const g = st.get(k); g.onsuccess = () => { if (!g.result) st.put(raw, k) }; tx.oncomplete = () => ok(); tx.onerror = () => bad(tx.error) } });
   const r = await fetch('/dashboard/editor/api/page/' + o.pid + '/save/v2', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content: JSON.stringify(c), locale: v.page.locale || 'en' }) });
   info.save = r.status;
   return info;
