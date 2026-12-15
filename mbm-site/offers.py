@@ -5,7 +5,7 @@ so the one-click order keeps working. This block carries everything above the bu
 (pain, agitate, solution, testimonial as a future pace, offer, one response line) for owners who are already moving.
 
 Pages:
-- <book>-eb-up / <book>-pb-up: Get Heard and Paid minicourse after a book order ($247).
+- <book>-eb-up / <book>-pb-up: Get Heard and Paid minicourse after a book order ($497).
 - <book>-eb-down / <book>-pb-down: The 30-Day Get Heard and Paid Planner after a no ($19.99).
 - mc-library: Complete Digital Library after the minicourse ($47; six e-books one by one = $119.94).
 - mc-tocs: The Overworked Creator System after the minicourse ($47; $97 on its own page).
@@ -165,7 +165,7 @@ def minicourse_up(key, kind):
          ("All 10 HOT BEATS Vol. X beats, the companion guide and the license", "Inside Module 3, potentially a $2,970 value"),
          ("Every update I add", "At no extra cost")],
         "A week from now, your songs are in your name, your next release has a date, ten stations have your pitch, and your price fits the buyer you have today.",
-        "$247", "", "One payment · Yours to keep", "",
+        "$497", "", "One payment · Yours to keep", "",
         "Click the gold button. It goes on the order you just placed.",
     )
 

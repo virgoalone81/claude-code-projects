@@ -7,9 +7,9 @@
 - co-secure.html -> checkout, secure-payment badge under the pay button
 - welcome.html   -> /get-heard-and-paid-97-welcome (page 47204400)
 
-Prices: every "today's price" sits in <span data-price>$247</span> or .tk-price, so the 72-hour sale block
+Prices: every "today's price" sits in <span data-price>$497</span> or .tk-price, so the 72-hour sale block
 (coupon72.js, appended to the first block of the sales page and checkout) can show $97 while it runs and
-fall back to $247 on its own. #ghpTicker is the regular price strip; the sale block hides it while it runs.
+fall back to $497 on its own. #ghpTicker is the regular price strip; the sale block hides it while it runs.
 Copy: PASTOR, one response line at the end, fourth-grade words, no banned words (checked at build).
 """
 import os, re, html, json
@@ -21,7 +21,7 @@ CO = "/get-heard-and-paid-97?utm_source=website&utm_medium=sales-page&utm_campai
 COURSE = SITE + "/school/course/get-heard-and-paid"
 VIDEO = "https://d1yei2z3i6k35z.cloudfront.net/8133091/6b1f2522abe799.98205916_MBM-01-minicourse-29s-web.mp4"
 POSTER = "https://d1yei2z3i6k35z.cloudfront.net/8133091/6aff81d8a47fe9.40129411_MBM-01-signup-poster.jpg"
-P = '<span data-price>$247</span>'
+P = '<span data-price>$497</span>'
 
 MCSS = r"""
 .mbb .strip{display:flex;justify-content:center;align-items:baseline;gap:14px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid rgba(212,175,55,.25);background:#0C0A06}
@@ -140,7 +140,7 @@ def cta(where, label="Get the minicourse for "):
 
 def strip():
     return ('<div class="strip" id="ghpTicker"><p class="tk-label">Get Heard and Paid &middot; Price now</p>'
-            '<p class="tk-price">$247</p><p class="tk-quote">One payment &middot; Yours to keep</p></div>')
+            '<p class="tk-price">$497</p><p class="tk-quote">One payment &middot; Yours to keep</p></div>')
 
 
 def faq_ld():
@@ -191,11 +191,11 @@ def sales():
 <ul class="get rv">{gets}</ul>
 <div class="bonus rv"><span class="tag">Bonus, inside Module 3</span><h3>HOT BEATS Vol. X</h3><p>All 10 beats, the companion guide and the license. Potentially a $2,970 value.</p></div>
 <table class="stack rv"><tbody>
-<tr><td>The Get Heard and Paid minicourse, 7 modules</td><td>$247</td></tr>
+<tr><td>The Get Heard and Paid minicourse, 7 modules</td><td>$497</td></tr>
 <tr><td>Bonus: HOT BEATS Vol. X</td><td>$2,970</td></tr>
 <tr><td>Finish all 7: PRO in my artist community</td><td>$97</td></tr>
 <tr><td>Finish all 7: a 15-minute call with me</td><td>$125</td></tr>
-<tr class="tot"><td>Total potential value</td><td>$3,439</td></tr>
+<tr class="tot"><td>Total potential value</td><td>$3,689</td></tr>
 <tr class="pay"><td>You pay<small>One payment. Yours to keep.</small></td><td>{P}</td></tr>
 </tbody></table>
 <div class="heroact rv">{cta("stack")}<small>One payment. It never charges again.</small></div>
@@ -221,7 +221,7 @@ def sales():
 <p class="rv"><b>P.S.</b> All 7 modules open on day one. Finish in 7 days or less, and you have your one-page plan to get heard and paid without a label.</p>
 <p class="rv"><b>P.P.S.</b> One payment gets you all 7 modules and all 10 HOT BEATS Vol. X beats. It's yours to keep, with every update I add.</p>
 </div>
-<div class="price rv"><span class="now tk-price">$247</span><span class="terms">One payment &middot; Yours to keep</span></div>
+<div class="price rv"><span class="now tk-price">$497</span><span class="terms">One payment &middot; Yours to keep</span></div>
 <p class="resp rv">Click the gold button. All 7 modules open the minute you pay.</p>
 <div class="heroact" style="margin-top:6px">{cta("ps")}</div>
 </div></section>
