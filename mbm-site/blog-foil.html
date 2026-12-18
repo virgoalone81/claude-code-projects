@@ -10,21 +10,21 @@
   100%{box-shadow:0 0 0 1px rgba(var(--foil),.38),0 0 20px 2px rgba(var(--foil),.24)}}
 .mbm-foil-fx{position:absolute;top:0;left:0;width:0;height:0;pointer-events:none;overflow:hidden;z-index:2}
 .mbm-foil-fx i{position:absolute;display:block}
-.mbm-foil-fx .holo{top:0;left:0;right:0;bottom:0;background:linear-gradient(115deg,rgba(255,0,153,0) 18%,rgba(255,0,153,.6) 30%,rgba(255,214,0,.6) 40%,rgba(0,255,170,.6) 50%,rgba(0,170,255,.6) 60%,rgba(173,0,255,.6) 70%,rgba(173,0,255,0) 82%);background-size:260% 260%;background-position:var(--mx,0%) var(--my,50%);mix-blend-mode:color-dodge;opacity:0;transition:opacity .45s ease}
+.mbm-foil-fx .holo{top:0;left:0;right:0;bottom:0;background:linear-gradient(115deg,rgba(255,0,153,0) 18%,rgba(255,0,153,.5) 32%,rgba(255,214,0,.5) 41%,rgba(0,255,170,.5) 50%,rgba(0,170,255,.5) 59%,rgba(173,0,255,.5) 68%,rgba(173,0,255,0) 82%);background-size:260% 260%;background-position:var(--mx,0%) var(--my,50%);mix-blend-mode:color-dodge;opacity:0;transition:opacity .45s ease}
 .mbm-foil-fx .shine{top:-25%;bottom:-25%;left:0;width:42%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.08) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 100%);mix-blend-mode:screen;transform:translateX(-130%) skewX(-16deg);opacity:0}
-.mbm-foil-on .shine{animation:mbmFoilSweep 7s ease-in-out .1s infinite}
-.mbm-foil-on .holo{animation:mbmFoilHolo 7s ease-in-out .1s infinite}
+.mbm-foil-on .shine{animation:mbmFoilSweep 9s ease-in-out .1s infinite}
+.mbm-foil-on .holo{animation:mbmFoilHolo 9s ease-in-out .1s infinite}
 @keyframes mbmFoilSweep{
   0%{transform:translateX(-130%) skewX(-16deg);opacity:0}
   3%{opacity:1}
-  24%{transform:translateX(290%) skewX(-16deg);opacity:.95}
-  27%,100%{transform:translateX(290%) skewX(-16deg);opacity:0}}
+  20%{transform:translateX(290%) skewX(-16deg);opacity:.95}
+  23%,100%{transform:translateX(290%) skewX(-16deg);opacity:0}}
 @keyframes mbmFoilHolo{
   0%{opacity:0;background-position:0% 50%}
-  9%{opacity:.26}
-  26%{opacity:.16;background-position:100% 50%}
-  40%,100%{opacity:0;background-position:100% 50%}}
-.mbm-foil-fx.mbm-foil-hover .holo{opacity:.34;animation:none}
+  8%{opacity:.16}
+  21%{opacity:.09;background-position:100% 50%}
+  32%,100%{opacity:0;background-position:100% 50%}}
+.mbm-foil-fx.mbm-foil-hover .holo{opacity:.26;animation:none}
 @media (prefers-reduced-motion:reduce){
   .mbm-foil-wait{opacity:1;transform:none;filter:none}
   .mbm-foil-lit,.mbm-foil-on .shine,.mbm-foil-on .holo{animation:none}
