@@ -1,0 +1,151 @@
+{
+ "global": {
+  "eyebrow": "Featured in the roundup",
+  "h1a": "What turns listeners into",
+  "h1b": "paying fans?",
+  "ring": "#6E9BC5",
+  "halo": "rgba(110,155,197,.16)",
+  "footer": [
+   "Read all 13 answers from artists",
+   "and music pros"
+  ]
+ },
+ "cards": [
+  {
+   "slug": "emily-white",
+   "name": "Emily White",
+   "cred": "CEO, Impact Data & Events; Partner, Collective Entertainment; author and host of How to Build a Sustainable Music Career and Collect All Revenue Streams",
+   "pull": "Fans want to support artists.",
+   "label": "Emily's answer",
+   "answer": [
+    "What turns listeners into paying fans is creating great art, giving fans the opportunity to share their contact information with artists directly, and then offering artists' music to fans via their website, Subvert, and Bandcamp. Collecting this direct to fan contact info will also allow artists to run pre-orders through their website and Bandcamp to monetize music before it's even out. Fans want to support artists in the best way possible, but they don't know how unless you tell them. By offering pre-orders and music through the aforementioned platforms, artists are then giving fans the opportunity to give them dollars, tens of dollars, hopefully hundreds or thousands of dollars in addition to direct ticket sales, merch, and future releases."
+   ],
+   "site": "collectiveentinc.com",
+   "photo": "src/emily-white.webp",
+   "crop": [
+    432,
+    70,
+    700
+   ],
+   "w": 1500,
+   "h": 870,
+   "qs": 28
+  },
+  {
+   "slug": "dave-lenahan",
+   "name": "Dave Lenahan",
+   "cred": "Singer-songwriter and host, Songwriter Connection podcast",
+   "pull": "Play the song live, in person.",
+   "label": "Dave's answer",
+   "answer": [
+    "Play the song live, in person, and stick around to meet the people who came to hear it. A stream ends when the song does — a conversation after a show turns a listener into someone who'll buy the next record, come back next time, and bring a friend."
+   ],
+   "site": "thedaveconnection.com",
+   "photo": "src/dave-lenahan.webp",
+   "crop": [
+    400,
+    110,
+    560
+   ],
+   "w": 1500,
+   "h": 1766
+  },
+  {
+   "slug": "markivus-nious",
+   "name": "Markivus Nious (Furyus)",
+   "cred": "Founder, Nious Media | Recording Artist, Producer & Media Executive",
+   "pull": "Build a relationship with your audience beyond the music.",
+   "label": "Markivus's answer",
+   "answer": [
+    "Build a relationship with your audience beyond the music. When people connect with your story, understand your purpose and feel like they're part of your journey, supporting you becomes more than a transaction. Give them something meaningful to belong to, rather than simply something to purchase."
+   ],
+   "site": "niousmedia.com",
+   "photo": "src/markivus-nious.jpg",
+   "crop": [
+    90,
+    70,
+    680
+   ],
+   "w": 900,
+   "h": 900
+  },
+  {
+   "slug": "tim-ristow",
+   "name": "Tim Ristow",
+   "cred": "Host of Tim Talks Christian Rock on Creative Christians",
+   "pull": "Invite listeners to buy the record.",
+   "label": "Tim's answer",
+   "answer": [
+    "My one move would be to invite listeners to buy the record right where they discover the song. When an artist tells me why they wrote a song, what they were wrestling with, or how their faith shaped the record, I'm more curious to hear the whole album. If I hear that story on YouTube and there's a direct purchase link in the description, I have an easy way to pick up the CD or vinyl and support the artist while the music is still on my mind."
+   ],
+   "site": "youtube.com/@timristow",
+   "photo": "src/tim-ristow.jpg",
+   "crop": [
+    30,
+    30,
+    840
+   ],
+   "w": 900,
+   "h": 900,
+   "qs": 32
+  },
+  {
+   "slug": "ryan-chavez",
+   "name": "Ryan \"Bounce Ball Boogie\" Chavez",
+   "cred": "Underground Nation Podcast",
+   "pull": "Community building.",
+   "label": "Ryan's answer",
+   "answer": [
+    "Community building. Give listeners a reason to feel connected to you beyond the music, then give them a clear way to support. Whether that's merch, tickets, or a membership. People support what they feel part of."
+   ],
+   "site": null,
+   "photo": "src/ryan-chavez.jpg",
+   "crop": [
+    0,
+    0,
+    900
+   ],
+   "w": 900,
+   "h": 900
+  },
+  {
+   "slug": "travis-marc",
+   "name": "Travis Marc",
+   "cred": "Host, The Musicians Mentor podcast",
+   "pull": "Creating an emotional or nostalgic type vibe.",
+   "label": "Travis's answer",
+   "answer": [
+    "Creating an emotional or nostalgic type vibe with your music can engage a listener and want them to directly, or indirectly attach themselves with your artistry. Long term this by default turns them into die hard 'fans' who will pay for your music or merchandise as they will feel more connected to what it is you do."
+   ],
+   "site": "musicians-mentor.com",
+   "photo": "src/travis-marc.jpg",
+   "crop": [
+    0,
+    0,
+    900
+   ],
+   "w": 900,
+   "h": 900
+  },
+  {
+   "slug": "saskhia-menendez",
+   "name": "Saskhia Menendez",
+   "cred": "Host, Music Industry Insights Worldwide podcast",
+   "pull": "Build a genuine relationship with your listeners.",
+   "label": "Saskhia's answer",
+   "answer": [
+    "The one move is to build a genuine relationship with your listeners, rather than treating them as numbers or streams. Give people a reason to feel part of your journey through honest communication, meaningful engagement and making them feel valued. When listeners feel connected to the person and story behind the music, they are much more likely to become paying fans who actively support your work."
+   ],
+   "site": "musicindustryinsightsworldwide.buzzsprout.com",
+   "photo": "src/saskhia-menendez.jpg",
+   "crop": [
+    300,
+    20,
+    340
+   ],
+   "w": 900,
+   "h": 900,
+   "qs": 32
+  }
+ ]
+}

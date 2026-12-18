@@ -1,0 +1,34 @@
+{
+ "global": {
+  "eyebrow": "Featured in the roundup",
+  "h1a": "What actually got",
+  "h1b": "your music heard?",
+  "ring": "#D4AF37",
+  "halo": "rgba(212,175,55,.12)",
+  "footer": [
+   "Read all 6 answers from independent",
+   "artists and music pros"
+  ]
+ },
+ "cards": [
+  {
+   "slug": "test-bobbo",
+   "name": "Bobbo Byrnes",
+   "cred": "Singer-songwriter, author and producer",
+   "pull": "I grew my bubble.",
+   "label": "Bobbo's answer",
+   "answer": [
+    "I grew my bubble. I found venues, bookstores, clubs, house concerts out of my area. I met people and made friends outside of my own bubble. I kept going, kept expanding. In 2026 I toured 7,000 miles across the U.S. and back and then across six countries in Europe over six weeks."
+   ],
+   "site": "bobbobyrnes.com",
+   "photo": "src/test-bobbo-card.jpg",
+   "crop": [
+    103,
+    232,
+    186
+   ],
+   "w": 1080,
+   "h": 1350
+  }
+ ]
+}

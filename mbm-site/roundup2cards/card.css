@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0b0b0b}
+.card{width:1080px;min-height:1350px;display:flex;flex-direction:column;padding:84px 96px 66px;color:#fff;font-family:Inter,sans-serif;
+  background:
+    radial-gradient(1100px 820px at 108% -8%, rgba(212,175,55,.17), rgba(212,175,55,0) 62%),
+    radial-gradient(1000px 760px at -12% 108%, rgba(74,105,132,.26), rgba(74,105,132,0) 62%),
+    #0b0b0b}
+.eyebrow{display:flex;align-items:center;gap:18px;color:#D4AF37;font:700 21px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase}
+.eyebrow:before{content:"";display:block;width:56px;height:2px;background:#D4AF37}
+h1{font:800 40px/1.2 Montserrat,sans-serif;margin-top:22px;letter-spacing:-.003em}
+h1 em{font-style:normal;color:#D4AF37}
+.who{display:flex;align-items:center;margin-top:46px}
+.ring{flex:none;width:198px;height:198px;border-radius:50%;border:6px solid var(--ring);box-shadow:0 0 0 11px var(--halo);overflow:hidden;position:relative;background:#111}
+.ring .ph{position:absolute;inset:0;background-repeat:no-repeat}
+.id{margin-left:36px}
+.name{font:800 54px/1.12 Montserrat,sans-serif;letter-spacing:-.005em}
+.cred{font:400 25px/1.45 Inter,sans-serif;color:#c3c9d2;margin-top:8px}
+.pull{font:800 44px/1.22 Montserrat,sans-serif;color:#D4AF37;margin-top:50px;letter-spacing:-.003em}
+.label{font:700 18px/1 Inter,sans-serif;letter-spacing:.3em;color:#8fa3b8;text-transform:uppercase;margin-top:30px}
+.who + .label{margin-top:60px}
+.quote{margin-top:16px;background:rgba(255,255,255,.055);border-left:5px solid #4A6984;padding:38px 56px 42px 44px}
+.quote p{font:400 var(--qs,34px)/1.5 Inter,sans-serif;color:#efefef}
+.quote p + p{margin-top:18px}
+.spacer{flex:1;min-height:80px}
+.foot{border-top:1px solid rgba(255,255,255,.16);padding-top:26px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.foot .l{font:400 22px/1.42 Inter,sans-serif;color:#a7adb6;max-width:600px}
+.foot .l b{color:#fff;font-weight:700}
+.foot .r{font:800 25px/1 Montserrat,sans-serif;color:#D4AF37;white-space:nowrap;padding-bottom:4px}
