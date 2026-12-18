@@ -90,6 +90,10 @@ def part2_html():
         for para in p['answer']:
             out.append(f'<p>{e(para)}</p>')
         out.append('</blockquote>')
+        if p['slug'] in CARDS:
+            url, h, words = CARDS[p['slug']]
+            who = p['name'].split(' (')[0].replace('\u201cBounce Ball Boogie\u201d ', '')
+            out.append(f'<figure class="card p2"><img src="{url}" width="1080" height="{h}" loading="lazy" alt="{e(who)}\u2019s answer card: {e(words)}"></figure>')
         out.append('</section>')
         out.append('')
     out.append('<section id="what-we-learned-part-2">')
@@ -105,6 +109,19 @@ def part2_html():
     out.append('</section>')
     return '\n'.join(out) + '\n'
 
+
+# Part 2 answer cards (same design as round 1, blue ring), rendered on his Mac by roundup2cards/render.js,
+# uploaded to systeme Files Dec 18. (url, height, alt words)
+CF = 'https://d1yei2z3i6k35z.cloudfront.net/8133091/'
+CARDS = {
+    'emily-white': (CF + '6b2517226be6a9.25559811_roundup-emily-white.jpg', 1506, 'fans want to support artists'),
+    'dave-lenahan': (CF + '6b251716b93a15.25605488_roundup-dave-lenahan.jpg', 1350, 'play the song live, in person'),
+    'markivus-nious': (CF + '6b2517251ae8f8.49708628_roundup-markivus-nious.jpg', 1350, 'build a relationship with your audience beyond the music'),
+    'tim-ristow': (CF + '6b251727b0eee5.76805313_roundup-tim-ristow.jpg', 1350, 'invite listeners to buy the record'),
+    'ryan-chavez': (CF + '6b251729dd7e43.37740451_roundup-ryan-chavez.jpg', 1350, 'community building'),
+    'travis-marc': (CF + '6b25172c99a309.76740347_roundup-travis-marc.jpg', 1350, 'creating an emotional or nostalgic type vibe'),
+    'saskhia-menendez': (CF + '6b25172f2bd998.21111274_roundup-saskhia-menendez.jpg', 1420, 'build a genuine relationship with your listeners'),
+}
 
 def must_replace(s, old, new, count=1):
     n = s.count(old)

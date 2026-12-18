@@ -1,0 +1,88 @@
+<!-- MBM FOIL START: Fleer-style foil shine and glow on blog pictures (Dec 18, 2026) -->
+<style>
+.mbm-foil-host{position:relative}
+.mbm-foil-img{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),filter .9s ease}
+.mbm-foil-wait{opacity:0;transform:translateY(18px) scale(.97);filter:brightness(.55) saturate(.6)}
+.mbm-foil-lit{animation:mbmFoilGlow 2.6s ease-out 1 both}
+@keyframes mbmFoilGlow{
+  0%{box-shadow:0 0 0 0 rgba(var(--foil),0),0 0 0 0 rgba(var(--foil),0)}
+  35%{box-shadow:0 0 0 2px rgba(var(--foil),.75),0 0 44px 8px rgba(var(--foil),.55)}
+  100%{box-shadow:0 0 0 1px rgba(var(--foil),.38),0 0 20px 2px rgba(var(--foil),.24)}}
+.mbm-foil-fx{position:absolute;top:0;left:0;width:0;height:0;pointer-events:none;overflow:hidden;z-index:2}
+.mbm-foil-fx i{position:absolute;display:block}
+.mbm-foil-fx .holo{top:0;left:0;right:0;bottom:0;background:linear-gradient(115deg,rgba(255,0,153,0) 18%,rgba(255,0,153,.6) 30%,rgba(255,214,0,.6) 40%,rgba(0,255,170,.6) 50%,rgba(0,170,255,.6) 60%,rgba(173,0,255,.6) 70%,rgba(173,0,255,0) 82%);background-size:260% 260%;background-position:var(--mx,0%) var(--my,50%);mix-blend-mode:color-dodge;opacity:0;transition:opacity .45s ease}
+.mbm-foil-fx .shine{top:-25%;bottom:-25%;left:0;width:42%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.08) 30%,rgba(255,255,255,.62) 50%,rgba(255,255,255,.08) 70%,rgba(255,255,255,0) 100%);mix-blend-mode:screen;transform:translateX(-130%) skewX(-16deg);opacity:0}
+.mbm-foil-on .shine{animation:mbmFoilSweep 7s ease-in-out .1s infinite}
+.mbm-foil-on .holo{animation:mbmFoilHolo 7s ease-in-out .1s infinite}
+@keyframes mbmFoilSweep{
+  0%{transform:translateX(-130%) skewX(-16deg);opacity:0}
+  3%{opacity:1}
+  24%{transform:translateX(290%) skewX(-16deg);opacity:.95}
+  27%,100%{transform:translateX(290%) skewX(-16deg);opacity:0}}
+@keyframes mbmFoilHolo{
+  0%{opacity:0;background-position:0% 50%}
+  9%{opacity:.26}
+  26%{opacity:.16;background-position:100% 50%}
+  40%,100%{opacity:0;background-position:100% 50%}}
+.mbm-foil-fx.mbm-foil-hover .holo{opacity:.34;animation:none}
+@media (prefers-reduced-motion:reduce){
+  .mbm-foil-wait{opacity:1;transform:none;filter:none}
+  .mbm-foil-lit,.mbm-foil-on .shine,.mbm-foil-on .holo{animation:none}
+  .mbm-foil-lit{box-shadow:0 0 0 1px rgba(var(--foil),.38),0 0 20px 2px rgba(var(--foil),.24)}}
+</style>
+<script>
+(function(){
+  if (window.__mbmFoil) return; window.__mbmFoil = 1;
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(list){
+    list.forEach(function(en){
+      if (!en.isIntersecting) return;
+      var img = en.target; io.unobserve(img); light(img);
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'}) : null;
+  function light(img){
+    img.classList.remove('mbm-foil-wait'); img.classList.add('mbm-foil-lit');
+    var fx = img.__mbmFx; if (fx) setTimeout(function(){ fx.classList.add('mbm-foil-on'); }, 350);
+  }
+  function wanted(img){
+    if (img.getAttribute('data-mbm-foil')) return false;
+    if (/\.svg(\?|#|$)/i.test(img.currentSrc || img.src || '')) return false;
+    if (img.closest('header,nav,footer,[data-no-foil]')) return false;
+    return img.getBoundingClientRect().width >= 220;
+  }
+  function place(img, fx){
+    fx.style.top = img.offsetTop + 'px'; fx.style.left = img.offsetLeft + 'px';
+    fx.style.width = img.offsetWidth + 'px'; fx.style.height = img.offsetHeight + 'px';
+    fx.style.borderRadius = getComputedStyle(img).borderRadius;
+  }
+  function arm(img){
+    var host = img.parentElement; if (!host) return;
+    img.setAttribute('data-mbm-foil', '1');
+    if (getComputedStyle(host).position === 'static') host.classList.add('mbm-foil-host');
+    var fx = document.createElement('span');
+    fx.className = 'mbm-foil-fx'; fx.setAttribute('aria-hidden', 'true');
+    fx.innerHTML = '<i class="holo"></i><i class="shine"></i>';
+    host.appendChild(fx); img.__mbmFx = fx;
+    img.style.setProperty('--foil', img.closest('.p2') ? '110,155,197' : '212,175,55');
+    img.classList.add('mbm-foil-img');
+    place(img, fx);
+    if ('ResizeObserver' in window) new ResizeObserver(function(){ place(img, fx); }).observe(img);
+    window.addEventListener('resize', function(){ place(img, fx); });
+    img.addEventListener('load', function(){ place(img, fx); });
+    img.addEventListener('pointermove', function(ev){
+      var r = img.getBoundingClientRect(); if (!r.width || !r.height) return;
+      fx.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+      fx.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+      fx.classList.add('mbm-foil-hover');
+    });
+    img.addEventListener('pointerleave', function(){ fx.classList.remove('mbm-foil-hover'); });
+    var r = img.getBoundingClientRect();
+    if (reduce || !io || (r.top < window.innerHeight && r.bottom > 0)) { light(img); }
+    else { img.classList.add('mbm-foil-wait'); io.observe(img); }
+  }
+  function scan(){ var all = document.getElementsByTagName('img'); for (var i = 0; i < all.length; i++) { if (wanted(all[i])) arm(all[i]); } }
+  function start(){ scan(); setTimeout(scan, 1500); setTimeout(scan, 4000); }
+  if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+})();
+</script>
+<!-- MBM FOIL END -->
